@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-22",
+  "source": "seed (substitueix scripts/sync_content.py amb el RSS de YouTube)",
+  "videos": [
+    {
+      "id": "F5CHXR1kyR8",
+      "title": { "ca": "Episodi 1, temporada 7. Estiu 2026 i festival de San Sebastián", "es": "Episodio 1, temporada 7. Verano 2026 y festival de San Sebastián", "en": "Episode 1, season 7. Summer 2026 and the San Sebastián festival" },
+      "description": { "ca": "Tornem amb la temporada 7: el que hem vist aquest estiu i el festival de San Sebastián.", "es": "Volvemos con la temporada 7: lo que hemos visto este verano y el festival de San Sebastián.", "en": "We are back with season 7: what we watched this summer and the San Sebastián festival." },
+      "date": "2026-08-01",
+      "category": "podcast"
+    },
+    {
+      "id": "E9wCggPAuUU",
+      "title": { "ca": "Entrevista amb l'Óscar Pardo, on parlem sobre Nicolas Cage i la filosofia", "es": "Entrevista con Óscar Pardo, donde hablamos de Nicolas Cage y la filosofía", "en": "Interview with Óscar Pardo, talking about Nicolas Cage and philosophy" },
+      "description": { "ca": "Nicolas Cage, filosofia i cinema: una conversa amb l'Óscar Pardo.", "es": "Nicolas Cage, filosofía y cine: una conversación con Óscar Pardo.", "en": "Nicolas Cage, philosophy and film: a conversation with Óscar Pardo." },
+      "date": "2025-11-20",
+      "category": "entrevista"
+    },
+    {
+      "id": "BgWBqCM95dY",
+      "title": { "ca": "Podcast, temporada 7. Especial Sitges amb el Jordi Bakero de convidat. Torna la Maria.", "es": "Podcast, temporada 7. Especial Sitges con Jordi Bakero invitado. Vuelve Maria.", "en": "Podcast, season 7. Sitges special with guest Jordi Bakero. Maria is back." },
+      "description": { "ca": "Bojos Pel Cine i Jordi Bakero: terror del bueno. Torna la Maria!", "es": "Bojos Pel Cine y Jordi Bakero: terror del bueno. ¡Vuelve Maria!", "en": "Bojos Pel Cine and Jordi Bakero: great horror. Maria is back!" },
+      "date": "2025-10-10",
+      "category": "podcast"
+    },
+    {
+      "id": "YpA3bhxi2sw",
+      "title": { "ca": "Caye Casas amb Bojos Pel Cine al TerrorMolins", "es": "Caye Casas con Bojos Pel Cine en TerrorMolins", "en": "Caye Casas with Bojos Pel Cine at TerrorMolins" },
+      "description": { "ca": "Entrevista a Caye Casas des del TerrorMolins.", "es": "Entrevista a Caye Casas desde TerrorMolins.", "en": "Interview with Caye Casas from TerrorMolins." },
+      "date": "2025-09-12",
+      "category": "entrevista"
+    },
+    {
+      "id": "amXrLbBbC3I",
+      "title": { "ca": "Entrevista amb David Pujol, director de la sèrie Gènesi", "es": "Entrevista con David Pujol, director de la serie Gènesi", "en": "Interview with David Pujol, director of the series Gènesi" },
+      "description": { "ca": "Parlem amb David Pujol de la sèrie Gènesi.", "es": "Hablamos con David Pujol de la serie Gènesi.", "en": "We talk to David Pujol about the series Gènesi." },
+      "date": "2025-06-20",
+      "category": "entrevista"
+    },
+    {
+      "id": "-XgLCga0aB8",
+      "title": { "ca": "Entrevista amb Nuria Trifol, directora de doblatge", "es": "Entrevista con Nuria Trifol, directora de doblaje", "en": "Interview with Nuria Trifol, dubbing director" },
+      "description": { "ca": "El doblatge, la veu i el cinema amb Nuria Trifol.", "es": "El doblaje, la voz y el cine con Nuria Trifol.", "en": "Dubbing, voice and film with Nuria Trifol." },
+      "date": "2024-11-05",
+      "category": "entrevista"
+    },
+    {
+      "id": "i00zJHo5lSQ",
+      "title": { "ca": "Ja estem al Festival de San Sebastián 2025", "es": "Ya estamos en el Festival de San Sebastián 2025", "en": "We are at the San Sebastián Film Festival 2025" },
+      "description": { "ca": "Des de San Sebastián, en directe.", "es": "Desde San Sebastián, en directo.", "en": "From San Sebastián, live." },
+      "date": "2025-09-15",
+      "category": "short"
+    },
+    {
+      "id": "fq8fNoucyeo",
+      "title": { "ca": "Buscant a Paco León i Najwa Nimri #festivaldecinedesansebastian", "es": "Buscando a Paco León y Najwa Nimri #festivaldecinedesansebastian", "en": "Looking for Paco León and Najwa Nimri #sansebastianfilmfestival" },
+      "description": { "ca": "Caça d'estrelles al festival de San Sebastián.", "es": "Caza de estrellas en el festival de San Sebastián.", "en": "Star hunting at the San Sebastián festival." },
+      "date": "2025-09-12",
+      "category": "short"
+    },
+    {
+      "id": "NVr1UozSKj0",
+      "title": { "ca": "Cinema negre a Barcelona", "es": "Cine negro en Barcelona", "en": "Film noir in Barcelona" },
+      "description": { "ca": "Noir a Barcelona.", "es": "Noir en Barcelona.", "en": "Noir in Barcelona." },
+      "date": "2025-08-20",
+      "category": "short"
+    },
+    {
+      "id": "lHXMmdnV64I",
+      "title": { "ca": "Berlinale i Raval", "es": "Berlinale y Raval", "en": "Berlinale and Raval" },
+      "description": { "ca": "Del festival de Berlín al Raval.", "es": "Del festival de Berlín al Raval.", "en": "From the Berlin festival to Raval." },
+      "date": "2025-03-10",
+      "category": "short"
+    }
+  ]
+}

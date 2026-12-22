@@ -1,0 +1,26 @@
+name: Sincronitzar podcast i vídeos
+# Quan hi ha un feed RSS configurat a config/feeds.json, actualitza
+# data/*.json automàticament. Si el feed falla, no toca res.
+on:
+  schedule:
+    - cron: "0 8 * * *"   # cada dia a les 08:00 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: sync-content
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 scripts/sync_content.py
+      - name: Desar canvis si n'hi ha
+        run: |
+          git config user.name "BojosPelCine bot"
+          git config user.email "bot@bojospelcine.cat"
+          git add data/
+          git diff --cached --quiet || (git commit -m "chore: sincronització automàtica de podcast, vídeos i novetats" && git push)

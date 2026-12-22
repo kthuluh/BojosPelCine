@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bojos Pel Cine — Podcast de cinema · Des de 2021</title>
+<meta name="description" content="Bojos Pel Cine: podcast de cinema en català. Recomanem bones pel·lícules de plataforma i de cinema, de tots els gèneres i èpoques. Escolta'ns a Spotify i iVoox i mira'ns a YouTube i Instagram.">
+<meta property="og:title" content="Bojos Pel Cine — Podcast de cinema">
+<meta property="og:description" content="Us recomanem bones pel·lícules de plataforma i de cinema, de tots els gèneres i èpoques. Salut i metratge!">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero-cinema.jpg">
+<meta name="theme-color" content="#041210">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/hero-cinema.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#inici" data-i18n="a11y.skip">Salta al contingut</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="brand" href="#inici" aria-label="Bojos Pel Cine — inici">
+      <span class="brand__logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="44" height="44"><circle cx="32" cy="32" r="30" fill="#00e5a0"/><circle cx="32" cy="32" r="28.5" fill="none" stroke="#041210" stroke-width="1.4"/><text x="32" y="27" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="900" font-size="13.5" fill="#041210">BOJOS</text><text x="32" y="39" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="9.5" fill="#041210">PEL CINE</text></svg>
+      </span>
+      <span class="brand__text"><strong>BOJOS <em>PEL</em></strong><span><em>CINE</em></span></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navegació principal">
+      <a href="#inici" class="nav__link nav__link--active" data-i18n="nav.home">Inici</a>
+      <a href="#quisom" class="nav__link" data-i18n="nav.about">Qui som</a>
+      <a href="#podcast" class="nav__link" data-i18n="nav.podcast">Podcast</a>
+      <a href="#videos" class="nav__link" data-i18n="nav.videos">Vídeos</a>
+      <a href="#novetats" class="nav__link" data-i18n="nav.news">Novetats</a>
+      <a href="#app" class="nav__link" data-i18n="nav.app">App Film Info</a>
+      <a href="#contacte" class="nav__link" data-i18n="nav.contact">Contacte</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang" role="group" aria-label="Idioma / Language / Idioma">
+        <button type="button" class="lang__btn" data-lang="ca" aria-pressed="true">CAT</button>
+        <button type="button" class="lang__btn" data-lang="es" aria-pressed="false">ESP</button>
+        <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+      <a class="btn btn--primary btn--sm" href="#newsletter" data-i18n="nav.subscribe">Subscriu-te</a>
+      <button class="burger" id="burger" aria-label="Obrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inici">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__overlay" aria-hidden="true"></div>
+  <div class="hero__content">
+    <div class="hero__logo" aria-hidden="true">
+      <svg viewBox="0 0 200 200" width="150" height="150"><circle cx="100" cy="100" r="96" fill="#00e5a0"/><circle cx="100" cy="100" r="90" fill="none" stroke="#041210" stroke-width="2"/><text x="100" y="88" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="900" font-size="42" fill="#041210">BOJOS</text><text x="100" y="118" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="28" fill="#041210">PEL CINE</text><text x="100" y="146" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="700" font-size="13" letter-spacing="4" fill="#041210">★ DES DE 2021 ★</text></svg>
+    </div>
+    <p class="hero__eyebrow" data-i18n="hero.eyebrow">Podcast de cinema · Des de 2021</p>
+    <h1 class="hero__title"><span>BOJOS</span> <span class="hero__title--teal">PEL CINE</span></h1>
+    <p class="hero__tagline" data-i18n="hero.tagline">Us recomanem bones pel·lícules de plataforma i de cinema, de tots els gèneres i èpoques, i promovem la cultura audiovisual. Salut i metratge!</p>
+    <div class="hero__ctas">
+      <a class="btn btn--primary" href="#podcast" id="heroPodcastBtn"></a>
+      <a class="btn btn--ghost" href="#videos" id="heroVideoBtn"></a>
+    </div>
+    <dl class="hero__stats">
+      <div class="stat"><dt data-i18n="stats.episodes">EPISODIS</dt><dd><span data-count="78">78</span>+</dd></div>
+      <div class="stat"><dt data-i18n="stats.videos">VÍDEOS RECENTS</dt><dd><span data-count="15">15</span></dd></div>
+      <div class="stat"><dt data-i18n="stats.since">FER RUMORS DES DE</dt><dd>2021</dd></div>
+      <div class="stat"><dt data-i18n="stats.platforms">PLATAFORMES</dt><dd><span data-count="6">6</span>+</dd></div>
+    </dl>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marqueeTrack"></div>
+</div>
+
+<!-- ============ QUI SOM ============ -->
+<section class="section" id="quisom">
+  <div class="container">
+    <p class="eyebrow" data-i18n="about.eyebrow">Qui som</p>
+    <h2 class="section__title" data-i18n="about.title">Tres bojos, un projector i moltes pel·lícules</h2>
+    <div class="about__grid">
+      <div class="about__text">
+        <p data-i18n="about.p1">Som <strong>Bojos Pel Cine</strong>: tres apassionats del setè art que, des de 2021, recomanem pel·lícules de plataforma i de cartellera, visitem festivals i entrevistem els seus protagonistes.</p>
+        <p data-i18n="about.p2">Parlem de cinema en català amb la passió de sempre: les pel·lícules que hem vist, les que creiem que no us podeu perdre i les que ens han marcat. Sense presses, sense guió, amb molt de metratge.</p>
+        <p data-i18n="about.p3">Escolta'ns a Spotify i iVoox, mira'ns a YouTube i segueix-nos a Instagram. I si vols, descarrega't la nostra app Film Info per organitzar la teva col·lecció.</p>
+        <div class="socials" id="aboutSocials"></div>
+      </div>
+      <div class="about__cards">
+        <article class="member reveal"><span class="member__avatar">C</span><div><h3>Cendrowsky</h3><p data-i18n="members.cendrowsky">Fundador i veu del podcast. Festivals, entrevistes i programació.</p></div></article>
+        <article class="member reveal"><span class="member__avatar">K</span><div><h3>Khtuluh</h3><p data-i18n="members.khtuluh">El gran cinèfil. El seu «Melocotonassu» és el moment més esperat.</p></div></article>
+        <article class="member reveal"><span class="member__avatar">P</span><div><h3>Sr. Pardal</h3><p data-i18n="members.pardal">L'observador. Opinió, humor i les pel·lícules dels bojos.</p></div></article>
+        <article class="member reveal"><span class="member__avatar">M</span><div><h3>Maria Duñó</h3><p data-i18n="members.maria">Col·laboradora i amiga. Cultura audiovisual i cinemes històrics.</p></div></article>
+      </div>
+    </div>
+
+    <h3 class="subsection__title" data-i18n="about.sectionsTitle">Les seccions del programa</h3>
+    <div class="section-cards">
+      <article class="info-card reveal"><h4 data-i18n="sections.1t">Les pel·lícules dels bojos</h4><p data-i18n="sections.1d">Allò que hem vist aquesta setmana, sense contemplacions.</p></article>
+      <article class="info-card reveal"><h4 data-i18n="sections.2t">La filmoteca del segle XX</h4><p data-i18n="sections.2d">Clàssics que cal revisar (i reverenciar) per sempre.</p></article>
+      <article class="info-card reveal"><h4 data-i18n="sections.3t">El Melocotonassu</h4><p data-i18n="sections.3d">La proposta de Khtuluh: una pel·lícula que hem de veure tots.</p></article>
+      <article class="info-card reveal"><h4 data-i18n="sections.4t">La proposta dels bojos</h4><p data-i18n="sections.4d">La pel·lícula de cartellera que no us podeu deixar perdre.</p></article>
+      <article class="info-card reveal"><h4 data-i18n="sections.5t">El contestador</h4><p data-i18n="sections.5d">Una persona del món del cinema ens respon unes preguntes.</p></article>
+    </div>
+
+    <ol class="timeline">
+      <li class="reveal"><span>2021</span><div><h4 data-i18n="timeline.1t">Neix Bojos Pel Cine</h4><p data-i18n="timeline.1d">Comença l'aventura: recomanacions de cinema en català.</p></div></li>
+      <li class="reveal"><span>2022</span><div><h4 data-i18n="timeline.2t">Podcast, Instagram i YouTube</h4><p data-i18n="timeline.2d">Arribem a Spotify, iVoox, Instagram i YouTube.</p></div></li>
+      <li class="reveal"><span>2024–2025</span><div><h4 data-i18n="timeline.3t">Festivals i entrevistes</h4><p data-i18n="timeline.3d">Sitges, TerrorMolins, San Sebastià i grans entrevistes.</p></div></li>
+      <li class="reveal"><span>2026</span><div><h4 data-i18n="timeline.4t">Temporada 7</h4><p data-i18n="timeline.4d">Tornem amb un programa nou cada mes. Salut i metratge!</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PODCAST ============ -->
+<section class="section section--alt" id="podcast">
+  <div class="container">
+    <p class="eyebrow" data-i18n="podcast.eyebrow">Podcast</p>
+    <h2 class="section__title" data-i18n="podcast.title">Escolta els últims episodis</h2>
+    <p class="section__lead" data-i18n="podcast.lead">Els episodis s'actualitzen sols quan publiquem un nou capítol. Escolta'ls aquí o directament a Spotify i iVoox.</p>
+
+    <div class="spotify-embed reveal">
+      <iframe title="Bojos Pel Cine a Spotify" src="https://open.spotify.com/embed/show/7KiGwDvF6c9iWWSPo8Qhdc?utm_source=generator&theme=0" height="152" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" loading="lazy"></iframe>
+    </div>
+
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="Filtrar per plataforma">
+        <button type="button" class="tab tab--active" data-platform="all" data-i18n="podcast.all">Tots</button>
+        <button type="button" class="tab" data-platform="ivoox">iVoox</button>
+        <button type="button" class="tab" data-platform="spotify">Spotify</button>
+      </div>
+      <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="podcastSearch" data-i18n-ph="podcast.searchPh" placeholder="Cerca episodis…"></label>
+    </div>
+    <p class="updated-note" id="podcastUpdated"></p>
+    <div class="cards" id="podcastGrid"></div>
+    <p class="empty" id="podcastEmpty" hidden data-i18n="common.noResults">No s'ha trobat cap resultat. Prova amb una altra cerca.</p>
+    <div class="center"><a class="btn btn--ghost" id="podcastAllIvoox" target="_blank" rel="noopener"></a></div>
+  </div>
+</section>
+
+<!-- ============ VÍDEOS ============ -->
+<section class="section" id="videos">
+  <div class="container">
+    <p class="eyebrow" data-i18n="videos.eyebrow">YouTube</p>
+    <h2 class="section__title" data-i18n="videos.title">Mira els últims vídeos</h2>
+    <p class="section__lead" data-i18n="videos.lead">Entrevistes, episodis complets i vídeos curts des del nostre canal. Els vídeos nous apareixen aquí automàticament.</p>
+    <div class="featured" id="featuredVideo"></div>
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="Filtrar vídeos">
+        <button type="button" class="tab tab--active" data-video-cat="all" data-i18n="videos.all">Tots</button>
+        <button type="button" class="tab" data-video-cat="entrevista" data-i18n="videos.interviews">Entrevistes</button>
+        <button type="button" class="tab" data-video-cat="podcast" data-i18n="videos.podcasts">Podcasts</button>
+        <button type="button" class="tab" data-video-cat="short" data-i18n="videos.shorts">Shorts</button>
+      </div>
+      <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="videoSearch" data-i18n-ph="videos.searchPh" placeholder="Cerca vídeos…"></label>
+    </div>
+    <p class="updated-note" id="videosUpdated"></p>
+    <div class="video-grid" id="videoGrid"></div>
+    <p class="empty" id="videoEmpty" hidden data-i18n="common.noResults">No s'ha trobat cap resultat. Prova amb una altra cerca.</p>
+    <div class="center"><a class="btn btn--ghost" id="videosChannelBtn" target="_blank" rel="noopener"></a></div>
+  </div>
+</section>
+
+<!-- ============ NOVETATS ============ -->
+<section class="section section--alt" id="novetats">
+  <div class="container">
+    <p class="eyebrow" data-i18n="news.eyebrow">Novetats</p>
+    <h2 class="section__title" data-i18n="news.title">Les últimes notícies de la casa</h2>
+    <p class="section__lead" data-i18n="news.lead">Noves publicacions, festivals, entrevistes i el darrer episodi o vídeo. Si subscrius a la newsletter, t'ho enviem a l'e-mail.</p>
+    <div class="news-grid" id="newsGrid"></div>
+  </div>
+</section>
+
+<!-- ============ APP FILM INFO ============ -->
+<section class="section" id="app">
+  <div class="container app__grid">
+    <div class="app__copy">
+      <p class="eyebrow" data-i18n="app.eyebrow">La nostra app</p>
+      <h2 class="section__title" data-i18n="app.title">Film Info</h2>
+      <p data-i18n="app.p1">La nostra aplicació per a Android per consultar i organitzar pel·lícules: guarda-les a la teva col·lecció, afegeix la teva valoració, consulta fitxes i mira tràilers.</p>
+      <ul class="app__features">
+        <li data-i18n="app.f1">Col·lecció personal de pel·lícules</li>
+        <li data-i18n="app.f2">Valoracions amb estrelles i ressenyes</li>
+        <li data-i18n="app.f3">Fitxes per gènere, actor, director o nota</li>
+        <li data-i18n="app.f4">Tràilers i pòsters directament a l'app</li>
+      </ul>
+      <div class="app__ctas">
+        <a class="btn btn--primary" id="appPlayBtn" target="_blank" rel="noopener"></a>
+        <a class="btn btn--ghost" href="#contacte" data-i18n="app.ask">Vols col·laborar?</a>
+      </div>
+      <p class="fineprint" data-i18n="app.note">App per a Android. Si l'enllaç no porta directament a la nostra fitxa, cerca «Film Info» a Google Play.</p>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="phone__screen">
+        <p class="phone__brand">FILM INFO</p>
+        <div class="phone__card"><span class="phone__poster">🎬</span><div><strong>La teva col·lecció</strong><small data-i18n="app.phone1">Pel·lícules, notes i valoracions</small></div></div>
+        <div class="phone__card"><span class="phone__poster">★ ★ ★ ★ ☆</span><div><strong data-i18n="app.phone2">Valora i ressenya</strong><small data-i18n="app.phone3">Fins a 5 estrelles</small></div></div>
+        <div class="phone__card"><span class="phone__poster">▶</span><div><strong data-i18n="app.phone4">Mira el tràiler</strong><small data-i18n="app.phone5">Sense sortir de l'app</small></div></div>
+        <p class="phone__foot">BOJOS PEL CINE</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter" id="newsletter">
+  <div class="container newsletter__box">
+    <p class="eyebrow" data-i18n="newsletter.eyebrow">Newsletter</p>
+    <h2 class="section__title" data-i18n="newsletter.title">Salut i metratge, al teu e-mail</h2>
+    <p data-i18n="newsletter.lead">Subscriu-te i rebràs les novetats, el darrer episodi i les recomanacions dels bojos. Sense spam: només cinema.</p>
+    <form id="newsletterForm" novalidate>
+      <label class="sr-only" for="nlEmail" data-i18n="newsletter.email">Correu electrònic</label>
+      <input type="email" id="nlEmail" name="email" required autocomplete="email" data-i18n-ph="newsletter.emailPh" placeholder="el-teu@correu.cat">
+      <button type="submit" class="btn btn--primary" data-i18n="newsletter.submit">Subscriure'm</button>
+    </form>
+    <p class="form__msg" id="nlMsg" role="status" aria-live="polite"></p>
+    <p class="fineprint" data-i18n="newsletter.fine">Podràs donar-te de baixa quan vulguis. Mai compartim les teves dades.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACTE ============ -->
+<section class="section" id="contacte">
+  <div class="container contact__grid">
+    <div>
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contacte</p>
+      <h2 class="section__title" data-i18n="contact.title">Parlem de cinema</h2>
+      <p data-i18n="contact.lead">Tens una recomanació, una proposta d'entrevista o vols que anem al teu festival? Escriu-nos!</p>
+      <div class="contact__info">
+        <p><span data-i18n="contact.emailLabel">Correu</span> <a id="contactEmailLink" href="#">hola@bojospelcine.cat</a></p>
+        <p><span data-i18n="contact.socialLabel">Xarxes</span></p>
+        <div class="socials" id="contactSocials"></div>
+      </div>
+    </div>
+    <form id="contactForm" novalidate>
+      <label><span data-i18n="contact.name">Nom</span><input type="text" name="name" required autocomplete="name"></label>
+      <label><span data-i18n="contact.email">Correu electrònic</span><input type="email" name="email" required autocomplete="email"></label>
+      <label><span data-i18n="contact.subject">Assumpte</span>
+        <select name="subject" id="contactSubject">
+          <option value="general" data-i18n="contact.sGeneral">Consulta general</option>
+          <option value="entrevista" data-i18n="contact.sInterview">Proposta d'entrevista</option>
+          <option value="festival" data-i18n="contact.sFestival">Festival o esdeveniment</option>
+          <option value="col·laboració" data-i18n="contact.sCollab">Col·laboració</option>
+          <option value="recomanació" data-i18n="contact.sRecom">Recomanació de pel·lícula</option>
+        </select>
+      </label>
+      <label><span data-i18n="contact.message">Missatge</span><textarea name="message" rows="5" required></textarea></label>
+      <input type="text" name="company" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="btn btn--primary" data-i18n="contact.send">Enviar missatge</button>
+      <p class="form__msg" id="contactMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a class="brand" href="#inici"><span class="brand__text"><strong>BOJOS <em>PEL</em></strong><span><em>CINE</em></span></span></a>
+      <p data-i18n="footer.tagline">Podcast de cinema · Des de 2021 · Salut i metratge!</p>
+    </div>
+    <nav aria-label="Peu de pàgina">
+      <a href="#quisom" data-i18n="nav.about">Qui som</a>
+      <a href="#podcast" data-i18n="nav.podcast">Podcast</a>
+      <a href="#videos" data-i18n="nav.videos">Vídeos</a>
+      <a href="#novetats" data-i18n="nav.news">Novetats</a>
+      <a href="#app" data-i18n="nav.app">App Film Info</a>
+      <a href="#contacte" data-i18n="nav.contact">Contacte</a>
+    </nav>
+    <div class="socials" id="footerSocials"></div>
+  </div>
+  <p class="footer__legal">© <span id="year">2026</span> Bojos Pel Cine · <span data-i18n="footer.legal">Fet amb ♥ des de Catalunya. Salut i metratge!</span></p>
+</footer>
+
+<!-- ============ VIDEO MODAL ============ -->
+<div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Reproductor de vídeo" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__box">
+    <button class="modal__close" data-close aria-label="Tanca">✕</button>
+    <div class="modal__player" id="modalPlayer"></div>
+    <h3 id="modalTitle"></h3>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

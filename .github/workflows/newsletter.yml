@@ -1,0 +1,36 @@
+name: Newsletter (butlletí)
+# DRY-RUN per defecte: genera newsletter-preview.html i no envia res.
+# Per enviar de veritat: posa els secrets SMTP_* i canvia
+# SEND_NEWSLETTER a "1" (vegeu GUIA_DESPLEGAMENT.md).
+# Cadència: cada 7 dies. Canvia el cron per enviar cada X dies
+# (ex.: "0 9 */3 * *" = cada 3 dies; "0 9 * * 1" = cada dilluns).
+on:
+  schedule:
+    - cron: "0 9 */7 * *"
+  workflow_dispatch:
+    inputs:
+      send:
+        description: "Enviar de veritat? (requereix secrets SMTP)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  newsletter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          SEND_NEWSLETTER: ${{ (github.event.inputs.send == 'true' && '1') || '0' }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+        run: python3 scripts/newsletter.py ${{ (github.event.inputs.send == 'true' && '--send') || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: newsletter-preview
+          path: newsletter-preview.html
