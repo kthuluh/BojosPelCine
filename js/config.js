@@ -42,5 +42,5 @@ window.BPC_CONFIG = {
   // Per trobar-lo: obre youtube.com/@bojospelcine, fes clic a «RSS»,
   // o inspecciona la pàgina i cerca channel_id. Deixa buit si no
   // vols fer-ho: la web continuarà funcionant amb data/videos.json.
-  youtubeChannelId: "https://www.youtube.com/feeds/videos.xml?channel_id=UCKGXProxR-FbaI3k9IohKeg",
+  youtubeChannelId: "UCKGXProxR-FbaI3k9IohKeg",
 };
