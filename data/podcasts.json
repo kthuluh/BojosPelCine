@@ -3,74 +3,544 @@
   "source": "seed (substitueix scripts/sync_content.py amb el RSS de iVoox)",
   "episodes": [
     {
-      "id": "t7-estiu-2026-sant-sebastian",
-      "title": { "ca": "Temporada 7. Estiu 2026 i festival de Sant Sebastià", "es": "Temporada 7. Verano 2026 y festival de San Sebastián", "en": "Season 7. Summer 2026 and the San Sebastián festival" },
-      "description": { "ca": "Tornem després d'una temporadeta parats. Expliquem el que hem vist aquest estiu i us portem el festival de Sant Sebastià. Un programa nou cada mes.", "es": "Volvemos tras una temporada parados. Contamos lo que hemos visto este verano y os traemos el festival de San Sebastián. Un programa nuevo cada mes.", "en": "We are back after a short break. We talk about what we watched this summer and bring you the San Sebastián festival. A new episode every month." },
-      "date": "2026-08-01",
-      "duration_min": 82,
+      "id": "podcast-2-temporada-7-especial-sitges-amb-el-jordi-bakero-de-2026-11-03",
+      "title": {
+        "ca": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria amb la seva secció.",
+        "es": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria amb la seva secció.",
+        "en": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria amb la seva secció."
+      },
+      "description": {
+        "ca": "Parlem del que hem vist a Sitges amb el Jordi Bakero com a convidat. Us expliquem que és el que més ens ha agradat i el que menys. Us recomanem el que creiem que s'ha d'anar a veure quan s'estreni. La Maria ens explica algunes curiositats molt interessants del festival de Sitges. Esperem que us agradi i el gaudiu tant com nosaltres fent-lo.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2026-11-03",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/podcast-2-temporada-7-especial-sitges-amb-el-audios-mp3_rf_183198797_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-2-temporada-7-especial-sitges-amb-el_mf_183198797_feed_1.mp3"
     },
     {
-      "id": "marco-2026-sergi-estella",
-      "title": { "ca": "Març 2026", "es": "Marzo 2026", "en": "March 2026" },
-      "description": { "ca": "Analitzem les novetats del març, com han anat els Oscars i teniu l'entrevista amb Sergi Estella, One Man Band.", "es": "Analizamos las novedades de marzo, cómo han ido los Oscar y tenéis la entrevista con Sergi Estella, One Man Band.", "en": "We review the March releases, how the Oscars went, and an interview with Sergi Estella, One Man Band." },
-      "date": "2026-03-15",
-      "duration_min": 41,
+      "id": "podcast-1-temporada-7-estiu-2026-i-festival-de-sant-sebastia-2026-10-01",
+      "title": {
+        "ca": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian",
+        "es": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian",
+        "en": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian"
+      },
+      "description": {
+        "ca": "Tornem, després d'una temporadeta parats hi tornem. Volem ser-hi per explicar-vos el que anem veient un cop al mes. Així que mantindrem la regularitat i cada mes us portarem un nou \"podcast\" amb les nostres opinions i impressions sobre el que hem vist. També inclourem alguna entrevista sempre que ens sigui possible.\n\nAquest mes us parlem del que em visa aquest estiu i en Cendrowsky ens explica les seves aventures pel festival de San Sebastián, al final us deixem amb l'entrevista al David Pujol director de Gènesi, la nova sèries sobre El Bulli que teniu a 3Cat. Esperem que gaudiu tant com nosal",
+        "es": "",
+        "en": ""
+      },
+      "date": "2026-10-01",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/podcast-1-temporada-7-estiu-2026-i-festival-audios-mp3_rf_181521924_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-1-temporada-7-estiu-2026-i-festival_mf_181521924_feed_1.mp3"
     },
     {
-      "id": "febrer-2026-verdi",
-      "title": { "ca": "Febrer 2026", "es": "Febrero 2026", "en": "February 2026" },
-      "description": { "ca": "Actualitat de cinema i sèries i la Maria Duñó ens parla dels 100 anys dels cinemes VERDI.", "es": "Actualidad de cine y series y la Maria Duñó nos habla de los 100 años de los cines VERDI.", "en": "Cinema and TV news, and Maria Duñó tells us about 100 years of the VERDI cinemas." },
-      "date": "2026-02-15",
-      "duration_min": 47,
+      "id": "marc-2026-2026-03-22",
+      "title": {
+        "ca": "Març 2026",
+        "es": "Març 2026",
+        "en": "Març 2026"
+      },
+      "description": {
+        "ca": "Analitzem les novetats del març, que hem vist, com han anat els Oscars i teniu l'entrevista amb Sergi Estella, One Man Band.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2026-03-22",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/marc-2026-audios-mp3_rf_170548339_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/marc-2026_mf_170548339_feed_1.mp3"
     },
     {
-      "id": "ultim-programa-any",
-      "title": { "ca": "Últim programa de l'any", "es": "Último programa del año", "en": "Last episode of the year" },
-      "description": { "ca": "Recomanacions de pel·lícules i sèries, entrevistes amb l'actriu Júlia Frigola i amb la coordinadora d'intimitat Aida de Sàrraga, i pel·lícules de cartellera per al 2026.", "es": "Recomendaciones de películas y series, entrevistas con la actriz Júlia Frigola y con la coordinadora de intimidad Aida de Sàrraga, y películas de cartelera para 2026.", "en": "Film and series recommendations, interviews with actress Júlia Frigola and intimacy coordinator Aida de Sàrraga, and cinema releases for 2026." },
-      "date": "2025-12-20",
-      "duration_min": 45,
+      "id": "febrer-2026-2026-02-12",
+      "title": {
+        "ca": "Febrer 2026",
+        "es": "Febrer 2026",
+        "en": "Febrer 2026"
+      },
+      "description": {
+        "ca": "Actualitat de cinema i sèries i la Maria Duñó ens parla dels 100 anys dels cinemes VERDI.\nSalut i metratge, família!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2026-02-12",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/febrer-2026-audios-mp3_rf_168324696_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/febrer-2026_mf_168324696_feed_1.mp3"
     },
     {
-      "id": "especial-sitges",
-      "title": { "ca": "Especial Sitges i recomanacions diverses", "es": "Especial Sitges y recomendaciones varias", "en": "Sitges special and assorted recommendations" },
-      "description": { "ca": "Avui és un programa diferent: el Khtuluh i el Cendrowsky us parlen del Festival de Sitges i de diverses propostes de cartellera i plataformes que heu de catar sí o sí. Salut i metratge, família!", "es": "Hoy es un programa diferente: el Khtuluh y el Cendrowsky os hablan del Festival de Sitges y de varias propuestas de cartelera y plataformas que tenéis que ver sí o sí. ¡Salud y metraje, familia!", "en": "A different kind of episode: Khtuluh and Cendrowsky talk about the Sitges Festival and assorted cinema and streaming picks you must see. Cheers and footage, family!" },
-      "date": "2025-10-10",
-      "duration_min": 80,
+      "id": "ultim-programa-de-l-any-2026-01-02",
+      "title": {
+        "ca": "Últim programa de l'any",
+        "es": "Últim programa de l'any",
+        "en": "Últim programa de l'any"
+      },
+      "description": {
+        "ca": "Recomanacions de pel·lis i sèries, entrevistes amb l'actriu Júlia Frigola i amb la coordinadora d'intimitat Aida de Sàrraga.\nTambé recomanem pel·lis de cartellera que vénen per al 2026.\nSalut i metratge, família!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2026-01-02",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/ultim-programa-l-any-audios-mp3_rf_165738610_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/ultim-programa-l-any_mf_165738610_feed_1.mp3"
     },
     {
-      "id": "programa-51-temp4",
-      "title": { "ca": "Programa 51 - Temp. 4: Les Pelis dels Bojos", "es": "Programa 51 - Temp. 4: Las Pelis de los Locos", "en": "Episode 51 - Season 4: The Madmen's Films" },
-      "description": { "ca": "Parlem de les novetats de cinema que hem anat a veure, de sèries com Severance o Chacal, del que ha passat amb els Gaudí i el proper Melocotonassu: Una mujer de París.", "es": "Hablamos de las novedades de cine que hemos ido a ver, de series como Severance o Chacal, de lo que ha pasado con los Gaudí y el próximo Melocotonassu: Una mujer de París.", "en": "We talk about the new films we have seen, series like Severance or Chacal, what happened with the Gaudí Awards and the next Melocotonassu: Una mujer de París." },
-      "date": "2025-01-15",
-      "duration_min": 75,
+      "id": "recomanacions-del-novembre-2025-12-01",
+      "title": {
+        "ca": "Recomanacions del novembre",
+        "es": "Recomanacions del novembre",
+        "en": "Recomanacions del novembre"
+      },
+      "description": {
+        "ca": "Fem repàs de sèries i pel·lis de plataformes, aluna cosa de cinema i la Maria Dunyó ens fa unes recomanacions pensant ja en el Nadal.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-12-01",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/recomanacions-del-novembre-audios-mp3_rf_163520508_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/recomanacions-del-novembre_mf_163520508_feed_1.mp3"
     },
     {
-      "id": "programa-49-nadal",
-      "title": { "ca": "Programa 49 - Temp. 4: Un Nadal de Cine", "es": "Programa 49 - Temp. 4: Una Navidad de Cine", "en": "Episode 49 - Season 4: A Christmas of Film" },
-      "description": { "ca": "Especial de Nadal amb les pel·lícules que hem estat veient aquests dies, amb especial atenció a «Cónclave» i «Nosferatu», i moltes altres. El proper Melocotonassu: «Incendies» de Villeneuve.", "es": "Especial de Navidad con las películas que hemos estado viendo estos días, con especial atención a «Cónclave» y «Nosferatu», y muchas más. El próximo Melocotonassu: «Incendies» de Villeneuve.", "en": "A Christmas special with the films we have been watching these days, with special attention to «Conclave» and «Nosferatu», and many more. The next Melocotonassu: Villeneuve's «Incendies»." },
-      "date": "2024-12-20",
-      "duration_min": 55,
+      "id": "especial-sitges-i-recomanacions-diverses-2025-10-30",
+      "title": {
+        "ca": "Especial Sitges i recomanacions diverses",
+        "es": "Especial Sitges i recomanacions diverses",
+        "en": "Especial Sitges i recomanacions diverses"
+      },
+      "description": {
+        "ca": "Avui és un programa diferent on el Cthuluh i en Cendrowsky us parlem del Festival de Sitges i de diverses propostes de cartellera i plataformes que heu de catar si o si.\nSalut i metratge, família!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-10-30",
       "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+      "ivoox_url": "https://www.ivoox.com/especial-sitges-i-recomanacions-diverses-audios-mp3_rf_161616212_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/especial-sitges-i-recomanacions-diverses_mf_161616212_feed_1.mp3"
+    },
+    {
+      "id": "62-el-meloco-affliction-els-filmets-romeria-2025-09-15",
+      "title": {
+        "ca": "62 - El Meloco: Affliction + Els Filmets: Romeria",
+        "es": "62 - El Meloco: Affliction + Els Filmets: Romeria",
+        "en": "62 - El Meloco: Affliction + Els Filmets: Romeria"
+      },
+      "description": {
+        "ca": "Us portem el primer Meloco de la nova temporada on desgranem la pel·lícula Aflicción (Affliction) amb Spoilers i tot el que creiem necessari dir. La Holy ens porta el seu primer Filmet de la temporada i ens parla de Romeria de la Carla Simón, no cal dir res més. Escolteu-lo i ja ens dieu!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-09-15",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/62-el-meloco-affliction-els-filmets-audios-mp3_rf_157842260_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/62-el-meloco-affliction-els-filmets_mf_157842260_feed_1.mp3"
+    },
+    {
+      "id": "61-temporada-5-supermans-i-dinosaures-pero-padre-no-hay-mas--2025-09-01",
+      "title": {
+        "ca": "61 - Temporada 5- Supermans i dinosaures però \"Padre no hay mas que uno\"",
+        "es": "61 - Temporada 5- Supermans i dinosaures però \"Padre no hay mas que uno\"",
+        "en": "61 - Temporada 5- Supermans i dinosaures però \"Padre no hay mas que uno\""
+      },
+      "description": {
+        "ca": "Parlem dels Blockbusters de l'estiu, Superman, Jurassic World. En Cendrowsky ha anat a veure l'última entrega de \"Padre no hay mas que uno\".  En Pardal ens parla de tots els films que ha pogut veure de l'Atlàntida Film Fest i altres cosetes que ha vist al Maldà. També parlem del terror estival que hem tingut amb Weapons I Devuélvemela.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-09-01",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/61-temporada-5-supermans-i-dinosaures-pero-audios-mp3_rf_156695482_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/61-temporada-5-supermans-i-dinosaures-pero_mf_156695482_feed_1.mp3"
+    },
+    {
+      "id": "60-el-meloco-mision-imposible-els-filmets-conte-d-estiu-2025-06-25",
+      "title": {
+        "ca": "60- El Meloco: Misión Imposible + Els Filmets \"Conte d'estiu\"",
+        "es": "60- El Meloco: Misión Imposible + Els Filmets \"Conte d'estiu\"",
+        "en": "60- El Meloco: Misión Imposible + Els Filmets \"Conte d'estiu\""
+      },
+      "description": {
+        "ca": "Acabem la temporada amb dues pelis molt diferents de l'any 1996.\nAnalitzem la primera entrega de la saga del Tom Cruise, amb el mític Brian De Palma com a director. I als Filmets de la Holy, \"Conte d'estiu\" de l'Eric Rohmer.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-06-25",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/60-el-meloco-mision-imposible-els-filmets-audios-mp3_rf_151039822_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/60-el-meloco-mision-imposible-els-filmets_mf_151039822_feed_1.mp3"
+    },
+    {
+      "id": "programa-59-el-terror-d-un-parenostre-lalala-i-el-respecte-a-2025-06-03",
+      "title": {
+        "ca": "Programa 59 - El terror d'un Parenostre Lalala i el respecte a la sala",
+        "es": "Programa 59 - El terror d'un Parenostre Lalala i el respecte a la sala",
+        "en": "Programa 59 - El terror d'un Parenostre Lalala i el respecte a la sala"
+      },
+      "description": {
+        "ca": "Parlem de les pelis Until Dawn, Parenostre, La Reina del Baile, Marco, Esmorza amb mi i de la sèrie Lala La canción entre d'altres. També ens queixem una mica de tot el que ens molesta en una sala de cine (una mica de haterisme sempre va bé)",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-06-03",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-59-el-terror-d-un-parenostre-lalala-audios-mp3_rf_149060567_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-59-el-terror-d-un-parenostre-lalala_mf_149060567_feed_1.mp3"
+    },
+    {
+      "id": "58-melocotonassu-the-royal-tenenbaums-2025-05-23",
+      "title": {
+        "ca": "58 Melocotonassu The Royal Tenenbaums",
+        "es": "58 Melocotonassu The Royal Tenenbaums",
+        "en": "58 Melocotonassu The Royal Tenenbaums"
+      },
+      "description": {
+        "ca": "Destripem amb l'amic productor publicitari Sergi Silvestre la meravellosa \"The Royal Tenenbaums\" del mestre Wes Anderson, i als Filmets de la Holy ella ens parla de \"También ésto pasará\" de la directora catalana Meri Ripoll.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-05-23",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/58-melocotonassu-the-royal-tenenbaums-audios-mp3_rf_148342360_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/58-melocotonassu-the-royal-tenenbaums_mf_148342360_feed_1.mp3"
+    },
+    {
+      "id": "57-les-pelis-dels-bojos-los-pecadores-de-la-pradera-2025-05-10",
+      "title": {
+        "ca": "57- Les pelis dels Bojos: \"Los pecadores de la pradera\"",
+        "es": "57- Les pelis dels Bojos: \"Los pecadores de la pradera\"",
+        "en": "57- Les pelis dels Bojos: \"Los pecadores de la pradera\""
+      },
+      "description": {
+        "ca": "Us fem un resum del nostre pas pel Bcn Film Fest. Parlem de pelis de cinema: Pecadores, El Contable 2, Warfare, Confidencial, Thunderbolts, Sorda. I de contingut de plataforma: Havoc, Black Mirror 7, Ash, entre d'altres. Salut i Metratge!!!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-05-10",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/57-les-pelis-dels-bojos-los-pecadores-de-audios-mp3_rf_146450013_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/57-les-pelis-dels-bojos-los-pecadores-de_mf_146450013_feed_1.mp3"
+    },
+    {
+      "id": "programa-56-el-meloco-despedidas-els-filmets-pequena-miss-su-2025-04-14",
+      "title": {
+        "ca": "Programa 56 -El Meloco : Despedidas + Els Filmets Pequeña Miss Sunshine",
+        "es": "Programa 56 -El Meloco : Despedidas + Els Filmets Pequeña Miss Sunshine",
+        "en": "Programa 56 -El Meloco : Despedidas + Els Filmets Pequeña Miss Sunshine"
+      },
+      "description": {
+        "ca": "Despedidas (Okuribito). Parlem i desgranem aquesta petita meravella de film japonès, que ens té el cor robat. Esperem que gaudiu tant com nosaltres fent-lo quan l'escolteu. La Holy Mary ens porta una pel·lícula indie que va fer les delícies de molts, \"Pequeña Miss Sunshine\"",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-04-14",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-56-el-meloco-despedidas-els-audios-mp3_rf_144937121_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-56-el-meloco-despedidas-els_mf_144937121_feed_1.mp3"
+    },
+    {
+      "id": "programa-55-l-adolescencia-placida-o-no-tant-a-holland-de-la-2025-04-03",
+      "title": {
+        "ca": "Programa 55 - L'Adolescència plàcida o no tant a Holland de la WokeNeus i els sonats de Yuma",
+        "es": "Programa 55 - L'Adolescència plàcida o no tant a Holland de la WokeNeus i els sonats de Yuma",
+        "en": "Programa 55 - L'Adolescència plàcida o no tant a Holland de la WokeNeus i els sonats de Yuma"
+      },
+      "description": {
+        "ca": "Els Bojos us portem les impressions de les últimes pel·lícules i sèries que hem vist. En Cendrowsky ens ve al·lucinat amb Adolescència i altres coses, entre elles també ha vist algun bunyol. En Pardal ens parla de la nova pel·lícula de la Kidman, Holland, i de vàries cosetes que ha vist entre cinema i plataforma. I en Kthuluh us vol fer veure sí o sí Last Stop in Yuma County..",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-04-03",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-55-l-adolescencia-placida-o-no-tant-audios-mp3_rf_144398647_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-55-l-adolescencia-placida-o-no-tant_mf_144398647_feed_1.mp3"
+    },
+    {
+      "id": "54-el-meloco-el-clan-de-los-irlandeses-els-filmets-tangerine-2025-03-16",
+      "title": {
+        "ca": "54 - El Meloco : EL CLAN DE LOS IRLANDESES + Els Filmets TANGERINE",
+        "es": "54 - El Meloco : EL CLAN DE LOS IRLANDESES + Els Filmets TANGERINE",
+        "en": "54 - El Meloco : EL CLAN DE LOS IRLANDESES + Els Filmets TANGERINE"
+      },
+      "description": {
+        "ca": "\"State of Grace\", un clàssic modern del 1990. En parlem apassionadament  d'aquest policíac mafiós, amb espòilers. I la Holy \nMary ens porta la peli \"Tangerine\" del 2015, que va donar la fama al Sean Baker ( Òscars per Anora)",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-03-16",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/54-el-meloco-el-clan-de-audios-mp3_rf_143224964_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/54-el-meloco-el-clan-de_mf_143224964_feed_1.mp3"
+    },
+    {
+      "id": "programa-53-el-rigor-de-la-vida-breu-un-amor-boig-i-la-super-2025-03-05",
+      "title": {
+        "ca": "Programa 53 - El rigor de la Vida breu, un Amor boig i la superficialitat de la Infiltrada",
+        "es": "Programa 53 - El rigor de la Vida breu, un Amor boig i la superficialitat de la Infiltrada",
+        "en": "Programa 53 - El rigor de la Vida breu, un Amor boig i la superficialitat de la Infiltrada"
+      },
+      "description": {
+        "ca": "Els Bojos us portem les impressions de les últimes pel·lícules I sèries que hem vist. En Cendrowsky ens parla de la \"Vida breve\" la nova sèrie de comèdia absurda de Movistar entre d'altres, en Pardal ens explica que li ha semblat l'últim film que ha vist al Maldà: \"l'Amour Ouf\" i en Kthuluh ens parla de la no tan rodona \"la Infiltrada\". A veure què en penseu vosaltres de tot el que diem.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-03-05",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-53-el-rigor-vida-audios-mp3_rf_141101796_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-53-el-rigor-vida_mf_141101796_feed_1.mp3"
+    },
+    {
+      "id": "programa-52-el-meloco-una-mujer-de-paris-de-charles-chaplin--2025-02-16",
+      "title": {
+        "ca": "Programa 52 - El Meloco: UNA MUJER DE PARÍS de Charles Chaplin + Filmets de la Holy AÚN ESTOY AQUI",
+        "es": "Programa 52 - El Meloco: UNA MUJER DE PARÍS de Charles Chaplin + Filmets de la Holy AÚN ESTOY AQUI",
+        "en": "Programa 52 - El Meloco: UNA MUJER DE PARÍS de Charles Chaplin + Filmets de la Holy AÚN ESTOY AQUI"
+      },
+      "description": {
+        "ca": "Avui repassem una de les pel·lícules de Chaplin, on ell no hi actúa, però que dirigeix, escriu, produeix i en composa la música.\nEns acompanya la convidada cinèfila Maite Orduña, experta en la matèria.\nAls Filmets de la Holy tenim \"Aún estoy aquí\" (2024), la bona proposta que la Holy ja ha vist.\nSalut i metratge, família!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-02-16",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-52-el-meloco-una-mujer-de-audios-mp3_rf_139908024_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-52-el-meloco-una-mujer-de_mf_139908024_feed_1.mp3"
+    },
+    {
+      "id": "programa-51-temp-4-les-pelis-dels-bojos-2025-02-03",
+      "title": {
+        "ca": "Programa 51 - Temp. 4 Les Pelis dels Bojos",
+        "es": "Programa 51 - Temp. 4 Les Pelis dels Bojos",
+        "en": "Programa 51 - Temp. 4 Les Pelis dels Bojos"
+      },
+      "description": {
+        "ca": "Parlem de les novetats en cine que hem anat a veure, vàrem coincidir tots tres a Flow als cinemes Malda, en Pardal ha vist The Apprentice, entre d'altres. Parlem de sèries que ens estan agradant o que ens han agradat molt com pot ser Severance o Chacal. Expliquem que ha passat amb els Gaudí. I en Cendrowsky anuncia el pròxim melocotonassu: Una mujer de París.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-02-03",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-51-temp-4-les-pelis-dels-audios-mp3_rf_139200985_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-51-temp-4-les-pelis-dels_mf_139200985_feed_1.mp3"
+    },
+    {
+      "id": "programa-50-el-meloco-incendies-els-filmets-de-la-holy-amb-s-2025-01-18",
+      "title": {
+        "ca": "Programa 50- El Meloco : INCENDIES + Els Filmets de la Holy amb \"SALVE MARIA\"",
+        "es": "Programa 50- El Meloco : INCENDIES + Els Filmets de la Holy amb \"SALVE MARIA\"",
+        "en": "Programa 50- El Meloco : INCENDIES + Els Filmets de la Holy amb \"SALVE MARIA\""
+      },
+      "description": {
+        "ca": "Parlem d'un drama brutal i duríssim, \"Incendies\", genialment explicat pel gran Denis Villeneuve triada pel Kthuluh i la Holy ens parla d'un altre drama \"Salve Maria\" dirigida per la Mar Coll.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-01-18",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-50-el-meloco-incendies-els-audios-mp3_rf_137891989_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-50-el-meloco-incendies-els_mf_137891989_feed_1.mp3"
+    },
+    {
+      "id": "programa-49-temp-4-les-pelis-dels-bojos-un-nadal-de-cine-2025-01-03",
+      "title": {
+        "ca": "Programa 49 - Temp. 4 Les Pelis dels Bojos : Un Nadal de Cine",
+        "es": "Programa 49 - Temp. 4 Les Pelis dels Bojos : Un Nadal de Cine",
+        "en": "Programa 49 - Temp. 4 Les Pelis dels Bojos : Un Nadal de Cine"
+      },
+      "description": {
+        "ca": "Especial de Nadal amb les pelis que hem estat veient aquests dies, amb especial atenció a \"Cónclave\" i \"Nosferatu\", però repassant també el documental nominat als Goya \"La guitarra flamenca de Yerai Cortés\", \"Sonic 3\", \"Volveréis\", \"Los años nuevos\", \"Heretic\", \"Queer\" i  \"Parthenope\" entre d'altres.\nUn Nadal de cine que no us podeu perdre.\nEl proper \"Melocotonassu\" en Khtuluh ens portarà \"Incendies\" del mestre Villeneuve.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2025-01-03",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-49-temp-4-les-pelis-dels-audios-mp3_rf_137424512_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-49-temp-4-les-pelis-dels_mf_137424512_feed_1.mp3"
+    },
+    {
+      "id": "programa-48-el-meloco-el-turista-accidental-els-filmets-de-l-2024-12-18",
+      "title": {
+        "ca": "Programa 48- El Meloco : EL TURISTA ACCIDENTAL + Els Filmets de la Holy amb \"LOS QUE SE QUEDAN\"",
+        "es": "Programa 48- El Meloco : EL TURISTA ACCIDENTAL + Els Filmets de la Holy amb \"LOS QUE SE QUEDAN\"",
+        "en": "Programa 48- El Meloco : EL TURISTA ACCIDENTAL + Els Filmets de la Holy amb \"LOS QUE SE QUEDAN\""
+      },
+      "description": {
+        "ca": "Una dramèdia del Lawrence Kasdan de l'any 1988 ha estat triada pel Pardal. Amb molts espòilers! I la Holy ens porta una peli de Nadal \" The Holdovers\"",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-12-18",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-48-el-meloco-el-turista-accidental-audios-mp3_rf_137035529_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-48-el-meloco-el-turista-accidental_mf_137035529_feed_1.mp3"
+    },
+    {
+      "id": "programa-47-les-pelis-dels-bojos-gladiadors-i-bruixes-2024-12-01",
+      "title": {
+        "ca": "Programa 47 Les pelis dels Bojos - Gladiadors i Bruixes",
+        "es": "Programa 47 Les pelis dels Bojos - Gladiadors i Bruixes",
+        "en": "Programa 47 Les pelis dels Bojos - Gladiadors i Bruixes"
+      },
+      "description": {
+        "ca": "Wicked, Gladiator 2, Emilia Pérez, Jurado nº 2, El Baño del Diablo\ni les novetats de plataforma: sèries, docus i pel·lis.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-12-01",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/programa-47-les-pelis-dels-bojos-gladiadors-audios-mp3_rf_136450086_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/programa-47-les-pelis-dels-bojos-gladiadors_mf_136450086_feed_1.mp3"
+    },
+    {
+      "id": "podcast-46-el-meloco-big-fish-els-filmets-de-la-holy-amb-la--2024-11-15",
+      "title": {
+        "ca": "Podcast 46- El \"Meloco\" - BIG FISH + Els Filmets de la Holy amb \"La habitación de al lado\"",
+        "es": "Podcast 46- El \"Meloco\" - BIG FISH + Els Filmets de la Holy amb \"La habitación de al lado\"",
+        "en": "Podcast 46- El \"Meloco\" - BIG FISH + Els Filmets de la Holy amb \"La habitación de al lado\""
+      },
+      "description": {
+        "ca": "Cendrowsky ha triat un gran clàssic del Tim Burton i els tres Bojos gaudim amb aquesta fantàstica història d'històries. I la Holy Mary ens parla de la primera pel·li de l'Almodóvar en anglès. Salut i Metratge!",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-11-15",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-46-el-meloco-big-fish-audios-mp3_rf_135961302_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-46-el-meloco-big-fish_mf_135961302_feed_1.mp3"
+    },
+    {
+      "id": "podcast-45-temp-4-les-pelis-dels-bojos-repas-al-sitges-film--2024-10-31",
+      "title": {
+        "ca": "Podcast 45 Temp. 4 - Les Pelis dels Bojos (Repàs al Sitges Film Fest i Joker 2 ens ha agradat?...)",
+        "es": "Podcast 45 Temp. 4 - Les Pelis dels Bojos (Repàs al Sitges Film Fest i Joker 2 ens ha agradat?...)",
+        "en": "Podcast 45 Temp. 4 - Les Pelis dels Bojos (Repàs al Sitges Film Fest i Joker 2 ens ha agradat?...)"
+      },
+      "description": {
+        "ca": "Repassem els films que hem vist aquest últim mes a les plataformes i al cinema, ens haurà agradat Joker 2?, que en pensem?, i la Substància? Us resumim el nostre pas pel Festival de Sitges, que hem vist?, que ens ha semblat? Esperem que gaudiu del contingut tant com nosaltres.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-10-31",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-45-temp-4-les-pelis-dels-audios-mp3_rf_135422595_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-45-temp-4-les-pelis-dels_mf_135422595_feed_1.mp3"
+    },
+    {
+      "id": "podcast-44-meloco-el-corazon-del-angel-filmets-holy-perfect--2024-10-18",
+      "title": {
+        "ca": "Podcast 44 \"Meloco\" EL CORAZÓN DEL ÁNGEL + Filmets Holy \"PERFECT BLUE\"",
+        "es": "Podcast 44 \"Meloco\" EL CORAZÓN DEL ÁNGEL + Filmets Holy \"PERFECT BLUE\"",
+        "en": "Podcast 44 \"Meloco\" EL CORAZÓN DEL ÁNGEL + Filmets Holy \"PERFECT BLUE\""
+      },
+      "description": {
+        "ca": "Parlem d'un noir clàssic de culte dirigida pel gran Alan Parker i amb un gran repartiment. I Els Filmets de la Holy amb un anime clàssic del Satoshi Kon, Perfect blue.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-10-18",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-44-meloco-el-corazon-del-angel-audios-mp3_rf_134995135_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-44-meloco-el-corazon-del-angel_mf_134995135_feed_1.mp3"
+    },
+    {
+      "id": "podcast-43-temp-4-les-pelis-dels-bojos-festival-sant-sebasti-2024-10-04",
+      "title": {
+        "ca": "Podcast 43 - Temp. 4 - Les Pelis dels Bojos - Festival Sant sebastià 2024",
+        "es": "Podcast 43 - Temp. 4 - Les Pelis dels Bojos - Festival Sant sebastià 2024",
+        "en": "Podcast 43 - Temp. 4 - Les Pelis dels Bojos - Festival Sant sebastià 2024"
+      },
+      "description": {
+        "ca": "Repassem algunes de les pelis que hem vist aquest més els Bojos i el pas del Cendrowsky pel festival de San Sebastian.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-10-04",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-43-temp-4-les-pelis-audios-mp3_rf_134488142_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-43-temp-4-les-pelis_mf_134488142_feed_1.mp3"
+    },
+    {
+      "id": "podcast-42-meloco-la-delgada-linea-roja-filmets-holy-bodies--2024-09-16",
+      "title": {
+        "ca": "Podcast 42 \"Meloco\" LA DELGADA LÍNEA ROJA + Filmets Holy \"Bodies Bodies Bodies\"",
+        "es": "Podcast 42 \"Meloco\" LA DELGADA LÍNEA ROJA + Filmets Holy \"Bodies Bodies Bodies\"",
+        "en": "Podcast 42 \"Meloco\" LA DELGADA LÍNEA ROJA + Filmets Holy \"Bodies Bodies Bodies\""
+      },
+      "description": {
+        "ca": "Parlem d'una pel·lícula bèl·lica molt especial, dirigida el 1998 per Terrence Malick i amb un gran repartiment. I Els Filmets de la Holy amb la comèdia de terror del 2022: \"Bodies, bodies, bodies\".Salut i Metratge",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-09-16",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-42-meloco-la-delgada-linea-roja-audios-mp3_rf_133868685_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-42-meloco-la-delgada-linea-roja_mf_133868685_feed_1.mp3"
+    },
+    {
+      "id": "podcast-41-temp-4-les-pelis-dels-bojos-2024-08-29",
+      "title": {
+        "ca": "Podcast 41 Temp. 4 Les Pelis dels Bojos",
+        "es": "Podcast 41 Temp. 4 Les Pelis dels Bojos",
+        "en": "Podcast 41 Temp. 4 Les Pelis dels Bojos"
+      },
+      "description": {
+        "ca": "Repassem algunes de les pelis que hem vist aquest estiu, Casa en Flames, La Trampa, Longlegs, Alien Romulus, Deadpool, Maxxine, Horizon o Buffalo Kids entre d'altres.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-08-29",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-41-temp-4-les-pelis-dels-bojos-audios-mp3_rf_133277717_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-41-temp-4-les-pelis-dels-bojos_mf_133277717_feed_1.mp3"
+    },
+    {
+      "id": "podcast-40-temp-3-pulp-fiction-2024-06-18",
+      "title": {
+        "ca": "Podcast 40 Temp. 3 - Pulp Fiction",
+        "es": "Podcast 40 Temp. 3 - Pulp Fiction",
+        "en": "Podcast 40 Temp. 3 - Pulp Fiction"
+      },
+      "description": {
+        "ca": "Últim episodi de la tercera temporada. Repassem les últimes novetats vistes a cinema i plataformes. Parlem de Furiosa, Segundo premio, Concrete Utopia, Slow, la Patria Perdida entre d'altres. Una mica de cinetúlia sobre el cinema que està funcionant en sales petites, petites produccions. La Holy ens parla de    But I'm a Cheerleader. I el Melocotonassu del Cendrowsky: Pulp Fiction. Quina millor manera d'acabar la temporada així que Relaxeu-vos i deixeu-vos portar cap aquest meravellós món que és el 7è art. Una abraçada Família. Salut i metratge. Ens veiem a les sales.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2024-06-18",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-40-temp-3-pulp-fiction-audios-mp3_rf_130493304_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-40-temp-3-pulp-fiction_mf_130493304_feed_1.mp3"
     }
   ]
 }
