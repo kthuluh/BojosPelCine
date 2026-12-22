@@ -29,13 +29,15 @@ window.BPC_CONFIG = {
   // Ara mateix apunta a una cerca perquè ningú torni un 404.
   appPlayUrl: "https://play.google.com/store/apps/details?id=com.filminfo.app&hl=es",
 
-  // --- Formulari de contacte / newsletter sense backend ---
-  // Opció gratuïta: crea un formulari a https://formspree.io i posa
-  // aquí l'endpoint (ex.: https://formspree.io/f/xxxxxxx).
-  // Si queda buit, la web funciona en mode local (guarda al navegador
-  // i obre el correu). Vegeu GUIA_DESPLEGAMENT.md.
-  formspreeEndpoint: "",
-  newsletterEndpoint: "", // mateix format que formspreeEndpoint
+  // --- Backend GRATUITO: Google Sheets + Apps Script (sin Formspree) ---
+  // 1. Crea una Google Sheet y pega backend/apps-script/Code.gs en
+  //    Extensiones → Apps Script.
+  // 2. Implementar → Aplicación web (acceso: Cualquiera) y copia la URL.
+  // 3. Pégala aquí. Guarda suscriptores y consultas en la hoja y envía
+  //    el correo de contacto directamente desde tu Gmail (MailApp).
+  // Si queda vacío, la web funciona en modo demo local (guarda en el
+  // navegador y abre el correo). Vegeu GUIA_DESPLEGAMENT.md §5.
+  googleSheetsWebhookUrl: "",
 
   // --- Sincronització automàtica (vegeu config/feeds.json) ---
   // YouTube: el feed RSS necessita el channel_id (UC...), no el @handle.
