@@ -37,7 +37,7 @@ window.BPC_CONFIG = {
   //    el correo de contacto directamente desde tu Gmail (MailApp).
   // Si queda vacío, la web funciona en modo demo local (guarda en el
   // navegador y abre el correo). Vegeu GUIA_DESPLEGAMENT.md §5.
-  googleSheetsWebhookUrl: "",
+  googleSheetsWebhookUrl: "https://script.google.com/macros/s/AKfycbxMgefiS01KSqoPHyPaeGm5nAObwkyoGQMoBuhVFWEAcTVKWLVTSh8rtFr69viss0iG/exec",
 
   // --- Sincronització automàtica (vegeu config/feeds.json) ---
   // YouTube: el feed RSS necessita el channel_id (UC...), no el @handle.
