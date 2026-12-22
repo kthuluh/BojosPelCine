@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-22",
+  "source": "seed (substitueix scripts/sync_content.py amb el RSS de iVoox)",
+  "episodes": [
+    {
+      "id": "t7-estiu-2026-sant-sebastian",
+      "title": { "ca": "Temporada 7. Estiu 2026 i festival de Sant Sebastià", "es": "Temporada 7. Verano 2026 y festival de San Sebastián", "en": "Season 7. Summer 2026 and the San Sebastián festival" },
+      "description": { "ca": "Tornem després d'una temporadeta parats. Expliquem el que hem vist aquest estiu i us portem el festival de Sant Sebastià. Un programa nou cada mes.", "es": "Volvemos tras una temporada parados. Contamos lo que hemos visto este verano y os traemos el festival de San Sebastián. Un programa nuevo cada mes.", "en": "We are back after a short break. We talk about what we watched this summer and bring you the San Sebastián festival. A new episode every month." },
+      "date": "2026-08-01",
+      "duration_min": 82,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    },
+    {
+      "id": "marco-2026-sergi-estella",
+      "title": { "ca": "Març 2026", "es": "Marzo 2026", "en": "March 2026" },
+      "description": { "ca": "Analitzem les novetats del març, com han anat els Oscars i teniu l'entrevista amb Sergi Estella, One Man Band.", "es": "Analizamos las novedades de marzo, cómo han ido los Oscar y tenéis la entrevista con Sergi Estella, One Man Band.", "en": "We review the March releases, how the Oscars went, and an interview with Sergi Estella, One Man Band." },
+      "date": "2026-03-15",
+      "duration_min": 41,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    },
+    {
+      "id": "febrer-2026-verdi",
+      "title": { "ca": "Febrer 2026", "es": "Febrero 2026", "en": "February 2026" },
+      "description": { "ca": "Actualitat de cinema i sèries i la Maria Duñó ens parla dels 100 anys dels cinemes VERDI.", "es": "Actualidad de cine y series y la Maria Duñó nos habla de los 100 años de los cines VERDI.", "en": "Cinema and TV news, and Maria Duñó tells us about 100 years of the VERDI cinemas." },
+      "date": "2026-02-15",
+      "duration_min": 47,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    },
+    {
+      "id": "ultim-programa-any",
+      "title": { "ca": "Últim programa de l'any", "es": "Último programa del año", "en": "Last episode of the year" },
+      "description": { "ca": "Recomanacions de pel·lícules i sèries, entrevistes amb l'actriu Júlia Frigola i amb la coordinadora d'intimitat Aida de Sàrraga, i pel·lícules de cartellera per al 2026.", "es": "Recomendaciones de películas y series, entrevistas con la actriz Júlia Frigola y con la coordinadora de intimidad Aida de Sàrraga, y películas de cartelera para 2026.", "en": "Film and series recommendations, interviews with actress Júlia Frigola and intimacy coordinator Aida de Sàrraga, and cinema releases for 2026." },
+      "date": "2025-12-20",
+      "duration_min": 45,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    },
+    {
+      "id": "especial-sitges",
+      "title": { "ca": "Especial Sitges i recomanacions diverses", "es": "Especial Sitges y recomendaciones varias", "en": "Sitges special and assorted recommendations" },
+      "description": { "ca": "Avui és un programa diferent: el Khtuluh i el Cendrowsky us parlen del Festival de Sitges i de diverses propostes de cartellera i plataformes que heu de catar sí o sí. Salut i metratge, família!", "es": "Hoy es un programa diferente: el Khtuluh y el Cendrowsky os hablan del Festival de Sitges y de varias propuestas de cartelera y plataformas que tenéis que ver sí o sí. ¡Salud y metraje, familia!", "en": "A different kind of episode: Khtuluh and Cendrowsky talk about the Sitges Festival and assorted cinema and streaming picks you must see. Cheers and footage, family!" },
+      "date": "2025-10-10",
+      "duration_min": 80,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    },
+    {
+      "id": "programa-51-temp4",
+      "title": { "ca": "Programa 51 - Temp. 4: Les Pelis dels Bojos", "es": "Programa 51 - Temp. 4: Las Pelis de los Locos", "en": "Episode 51 - Season 4: The Madmen's Films" },
+      "description": { "ca": "Parlem de les novetats de cinema que hem anat a veure, de sèries com Severance o Chacal, del que ha passat amb els Gaudí i el proper Melocotonassu: Una mujer de París.", "es": "Hablamos de las novedades de cine que hemos ido a ver, de series como Severance o Chacal, de lo que ha pasado con los Gaudí y el próximo Melocotonassu: Una mujer de París.", "en": "We talk about the new films we have seen, series like Severance or Chacal, what happened with the Gaudí Awards and the next Melocotonassu: Una mujer de París." },
+      "date": "2025-01-15",
+      "duration_min": 75,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    },
+    {
+      "id": "programa-49-nadal",
+      "title": { "ca": "Programa 49 - Temp. 4: Un Nadal de Cine", "es": "Programa 49 - Temp. 4: Una Navidad de Cine", "en": "Episode 49 - Season 4: A Christmas of Film" },
+      "description": { "ca": "Especial de Nadal amb les pel·lícules que hem estat veient aquests dies, amb especial atenció a «Cónclave» i «Nosferatu», i moltes altres. El proper Melocotonassu: «Incendies» de Villeneuve.", "es": "Especial de Navidad con las películas que hemos estado viendo estos días, con especial atención a «Cónclave» y «Nosferatu», y muchas más. El próximo Melocotonassu: «Incendies» de Villeneuve.", "en": "A Christmas special with the films we have been watching these days, with special attention to «Conclave» and «Nosferatu», and many more. The next Melocotonassu: Villeneuve's «Incendies»." },
+      "date": "2024-12-20",
+      "duration_min": 55,
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"
+    }
+  ]
+}

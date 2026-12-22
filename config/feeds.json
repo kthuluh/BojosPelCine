@@ -1,0 +1,7 @@
+{
+  "_comment": "Feeds RSS per a scripts/sync_content.py (GitHub Actions). Si un feed falla, el script NO trenca la web: conserva data/*.json. Troba el RSS de iVoox al botó RSS de la pàgina del podcast (ivoox.com/podcast-bojospelcine...). YouTube: https://www.youtube.com/feeds/videos.xml?channel_id=UC... (cal el channel_id, vegeu js/config.js).",
+  "ivoox_rss": "",
+  "youtube_rss": "",
+  "max_items": 30,
+  "data_dir": "data"
+}

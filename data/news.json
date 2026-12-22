@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-22",
+  "_comment": "«manual»: edita aquest bloc per publicar una novetat (copia un element i canvia els camps). «auto»: el generen scripts/sync_content.py a partir del darrer podcast i vídeo; la web també els deriva en directe si falta. Els camps title/description accepten ca/es/en i cauen a ca.",
+  "manual": [
+    {
+      "id": "temporada-7",
+      "date": "2026-08-01",
+      "tag": { "ca": "Podcast", "es": "Podcast", "en": "Podcast" },
+      "title": { "ca": "Tornem amb la temporada 7: un programa nou cada mes", "es": "Volvemos con la temporada 7: un programa nuevo cada mes", "en": "Back with season 7: a new episode every month" },
+      "description": { "ca": "Després d'una temporadeta parats, tornem amb el programa d'estiu i el festival de Sant Sebastià. Escolta'ns a Spotify i iVoox!", "es": "Tras una temporada parados, volvemos con el programa de verano y el festival de San Sebastián. ¡Escúchanos en Spotify e iVoox!", "en": "After a short break, we are back with the summer episode and the San Sebastián festival. Listen to us on Spotify and iVoox!" },
+      "url": "https://www.ivoox.com/podcast-bojospelcine_sq_f11313064_1.html",
+      "url_label": { "ca": "Escoltar l'episodi", "es": "Escuchar el episodio", "en": "Listen to the episode" }
+    },
+    {
+      "id": "san-sebastian-2025",
+      "date": "2025-09-15",
+      "tag": { "ca": "Festival", "es": "Festival", "en": "Festival" },
+      "title": { "ca": "Estem al Festival de San Sebastián 2025", "es": "Estamos en el Festival de San Sebastián 2025", "en": "We are at the San Sebastián Film Festival 2025" },
+      "description": { "ca": "Ja estem al festival de San Sebastián: entrevistes, vídeos curts i molta cinta. Segueix-nos a Instagram i YouTube per no perdre't res.", "es": "Ya estamos en el festival de San Sebastián: entrevistas, vídeos cortos y mucha cinta. Síguenos en Instagram y YouTube para no perderte nada.", "en": "We are at the San Sebastián festival: interviews, short videos and lots of footage. Follow us on Instagram and YouTube so you miss nothing." },
+      "url": "https://www.youtube.com/@bojospelcine",
+      "url_label": { "ca": "Veure els vídeos", "es": "Ver los vídeos", "en": "Watch the videos" }
+    },
+    {
+      "id": "app-film-info",
+      "date": "2025-06-01",
+      "tag": { "ca": "App", "es": "App", "en": "App" },
+      "title": { "ca": "Film Info: organitza la teva col·lecció de pel·lícules", "es": "Film Info: organiza tu colección de películas", "en": "Film Info: organise your film collection" },
+      "description": { "ca": "La nostra app per a Android et permet guardar pel·lícules, valorar-les, consultar fitxes i mirar tràilers. Descarrega-la i fes-te'n boja (i boig) de cinema.", "es": "Nuestra app para Android te permite guardar películas, valorarlas, consultar fichas y ver tráilers. Descárgala y ponte loco (y loca) de cine.", "en": "Our Android app lets you save films, rate them, check credits and watch trailers. Download it and go mad for film." },
+      "url": "https://play.google.com/store/search?q=Film%20Info&c=apps",
+      "url_label": { "ca": "Anar a Google Play", "es": "Ir a Google Play", "en": "Go to Google Play" }
+    }
+  ],
+  "auto": []
+}
