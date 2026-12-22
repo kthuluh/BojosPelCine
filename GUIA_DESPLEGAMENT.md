@@ -97,7 +97,8 @@ que incluye el repo en `backend/apps-script/Code.gs`. El formulario de
 contacto **envía el correo directamente** desde tu Gmail con `MailApp`
 (a `bojospelcine@gmail.com`, con «Responder» al visitante) y lo guarda
 en la hoja. La newsletter lee los suscriptores de esa misma hoja y
-envía con **Brevo** (gratis, 300/día) o SMTP.
+envía **directamente desde el mismo Gmail**
+(`bojospelcine@gmail.com`) por SMTP. Brevo queda solo como respaldo.
 
 ### Paso 1 — Crear la base de datos (5 min, una sola vez)
 
@@ -129,15 +130,22 @@ local (guarda en el navegador y abre el correo).
 
 ### Paso 3 — Newsletter automática
 
-1. En **Settings → Secrets and variables → Actions** crea:
+1. Crea una **contraseña de aplicación** de Gmail (solo una vez):
+   - Activa la **verificación en 2 pasos** en la cuenta
+     `bojospelcine@gmail.com` (myaccount.google.com → Seguridad).
+   - Ve a **Google → Seguridad → Contraseñas de aplicación** →
+     crea una (nombre: «Bojos Pel Cine newsletter»). Te dará un código
+     de **16 caracteres** (p. ej. `abcd efgh ijkl mnop`): úsalo tal cual,
+     sin espacios, como `SMTP_PASSWORD`. Nunca uses tu contraseña normal.
+2. En **Settings → Secrets and variables → Actions** crea:
    - `NEWSLETTER_CSV_URL` = la URL del Paso 1 **+ `?format=csv&sheet=Suscriptores`**
-   - `BREVO_API_KEY` y `BREVO_SENDER_EMAIL` (recomendado) **o** los SMTP:
-     `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM`
-2. Brevo (gratis): [brevo.com](https://www.brevo.com) → crea cuenta →
-   **Settings → SMTP & API → API Keys** → copia la clave. El remitente
-   debe estar verificado (verifica tu dominio o tu correo en Brevo).
-   Alternativa Gmail: Google → Seguridad → Contraseñas de aplicación
-   (SMTP `smtp.gmail.com:587`).
+   - `SMTP_HOST` = `smtp.gmail.com`
+   - `SMTP_PORT` = `587`
+   - `SMTP_USER` = `bojospelcine@gmail.com`
+   - `SMTP_PASSWORD` = la contraseña de aplicación de 16 caracteres
+   - `MAIL_FROM` = `bojospelcine@gmail.com`
+   - (Opcional, solo respaldo) `BREVO_API_KEY` + `BREVO_SENDER_EMAIL`
+     si algún día quieres enviar más de ~500 correos/día.
 3. Ejecuta **Actions → Newsletter → Run workflow → send = true** para
    probarla, o déjala en automático: el workflow está en
    `cron: "0 9 */7 * *"` = **cada 7 días**. Cambia el cron por

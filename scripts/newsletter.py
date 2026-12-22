@@ -116,13 +116,13 @@ def main():
     emails = load_subscribers()
     print(f"[newsletter] Destinataris: {len(emails)}")
     if not send:
-        print("[newsletter] DRY-RUN: no s'envia res. Afegeix --send + SEND_NEWSLETTER=1 i BREVO_API_KEY o les variables SMTP."); return
-    if os.environ.get("BREVO_API_KEY") and os.environ.get("BREVO_SENDER_EMAIL"):
+        print("[newsletter] DRY-RUN: no s'envia res. Afegeix --send + SEND_NEWSLETTER=1 i les variables SMTP de Gmail (o BREVO_*)."); return
+    if os.environ.get("SMTP_HOST"):
+        send_via_smtp(emails, html)  # Gmail directament (mètode preferit)
+    elif os.environ.get("BREVO_API_KEY") and os.environ.get("BREVO_SENDER_EMAIL"):
         send_via_brevo(emails, html)
-    elif os.environ.get("SMTP_HOST"):
-        send_via_smtp(emails, html)
     else:
-        print("[newsletter] Falta el transport: posa BREVO_API_KEY+BREVO_SENDER_EMAIL o SMTP_HOST.", file=sys.stderr)
+        print("[newsletter] Falta el transport: posa SMTP_HOST (Gmail) o BREVO_API_KEY+BREVO_SENDER_EMAIL.", file=sys.stderr)
         sys.exit(2)
     print("[newsletter] Enviat!")
 
