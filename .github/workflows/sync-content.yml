@@ -4,6 +4,9 @@ name: Sincronitzar podcast i vídeos
 on:
   schedule:
     - cron: "0 8 * * *"   # cada dia a les 08:00 UTC
+  push:
+    branches: [main]
+    paths: ["config/feeds.json", "scripts/sync_content.py"]  # sincronitza en canviat un feed
   workflow_dispatch: {}
 permissions:
   contents: write

@@ -41,14 +41,51 @@ def parse_date(raw):
         except Exception: continue
     return None
 
+BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# YouTube rebutja (403 / pàgina de consentiment) els user-agents de bot:
+# provem primer un navegador, després l'agent del bot.
+USER_AGENTS = [BROWSER_UA, UA["User-Agent"]]
+
 def fetch(url, timeout=25):
     if not url: return None
+    last = None
+    for ua in USER_AGENTS:
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": ua,
+                "Accept": "application/atom+xml, application/rss+xml, text/xml, application/xml, */*",
+                "Accept-Language": "ca,es;q=0.9,en;q=0.8",
+            })
+            with urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()) as r:
+                data = r.read()
+                print(f"[sync] {r.status} {r.headers.get('Content-Type','?')} · {len(data)} bytes · {url}")
+                if data.strip().startswith((b"<", b"<?xml")):
+                    return data
+                print(f"[sync] Resposta no-XML (primeros 200 bytes): {data[:200]!r}", file=sys.stderr)
+        except Exception as e:
+            last = e
+            print(f"[sync] Intent amb UA {ua[:40]}… fallit: {e}", file=sys.stderr)
+    print(f"[sync] ATENCIÓ: no s'ha pogut baixar {url} ({last}). Es conserva la versió actual.", file=sys.stderr)
+    return None
+
+def guess_category(title):
+    """El feed Atom de YouTube no porta categories: heurística pel títol."""
+    t = (title or "").strip()
+    if t.startswith("#"):
+        return "short"
+    if "entrevista" in t.lower():
+        return "entrevista"
+    return "podcast"
+
+def parse_duration_min(raw):
+    if not raw: return None
+    parts = raw.strip().split(":")
     try:
-        req = urllib.request.Request(url, headers=UA)
-        with urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()) as r:
-            return r.read()
-    except Exception as e:
-        print(f"[sync] ATENCIÓ: no s'ha pogut baixar {url} ({e}). Es conserva la versió actual.", file=sys.stderr)
+        if len(parts) == 3: secs = int(parts[0]) * 3600 + int(parts[1]) * 60 + int(parts[2])
+        elif len(parts) == 2: secs = int(parts[0]) * 60 + int(parts[1])
+        else: secs = int(float(parts[0]))
+        return max(1, round(secs / 60))
+    except Exception:
         return None
 
 def load_json(path, default):
@@ -75,23 +112,26 @@ def parse_rss_podcasts(data, existing):
         title = first(it, "title") or ""
         if not title: continue
         link = first(it, "link") or ""
-        desc = first(it, "description", "itunes:summary", "{http://www.itunes.com/dtds/podcast-2.0.dtd}summary") or ""
+        summ = it.find("{http://www.itunes.com/dtds/podcast-2.0.dtd}summary")
+        desc = (summ.text.strip() if summ is not None and summ.text else "") or first(it, "description") or ""
         date = parse_date(first(it, "pubDate", "date")) or datetime.now(timezone.utc).date().isoformat()
         enc = it.find("enclosure")
         audio = enc.get("url") if enc is not None else None
         did = slug(title) + "-" + date
         old = existing.get(did) or {}
+        dur_el = it.find("{http://www.itunes.com/dtds/podcast-2.0.dtd}duration")
+        duration_min = parse_duration_min(dur_el.text if dur_el is not None else None) or old.get("duration_min")
         ep = {
             "id": did,
             "title": old.get("title") or {"ca": title, "es": title, "en": title},
-            "description": old.get("description") or {"ca": re.sub(r"<[^>]+>", "", desc)[:600], "es": "", "en": ""},
+            "description": old.get("description") or {"ca": re.sub(r"<[^>]+>", "", desc).strip()[:900], "es": "", "en": ""},
             "date": date,
             "platform": "both",
             "ivoox_url": link,
             "spotify_url": old.get("spotify_url", "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc"),
         }
         if audio: ep["audio_url"] = audio
-        if old.get("duration_min"): ep["duration_min"] = old["duration_min"]
+        if duration_min: ep["duration_min"] = duration_min
         out.append(ep)
     out.sort(key=lambda e: e["date"], reverse=True)
     return out
@@ -105,14 +145,21 @@ def parse_atom_youtube(data, existing):
         title = e.findtext("a:title", namespaces=NS) or ""
         if not vid or not title: continue
         date = parse_date(e.findtext("a:published", namespaces=NS) or "") or datetime.now(timezone.utc).date().isoformat()
-        cat = (e.findtext("a:category", namespaces=NS) or "").lower()
         old = existing.get(vid) or {}
+        # Descripció real del feed (la darrera <media:description> / <a:summary> si existeix)
+        desc_el = e.find("{http://search.yahoo.com/mrss/}description")
+        desc = desc_el.text.strip() if desc_el is not None and desc_el.text else ""
+        category = guess_category(title)
+        if category == "podcast" and old.get("category") in ("entrevista", "short") and old.get("title", {}).get("ca") == title:
+            category = old["category"]  # conserva una categoria manual si el títol no canvia
+        # La descripció de ca sempre ve del feed (les traduccions es conserven)
+        old_desc = old.get("description") or {}
         out.append({
             "id": vid,
             "title": old.get("title") or {"ca": title, "es": title, "en": title},
-            "description": old.get("description") or {"ca": "", "es": "", "en": ""},
+            "description": {"ca": desc[:600] or old_desc.get("ca", ""), "es": old_desc.get("es", ""), "en": old_desc.get("en", "")},
             "date": date,
-            "category": old.get("category") or ("short" if "short" in cat else "podcast"),
+            "category": category,
         })
     out.sort(key=lambda v: v["date"], reverse=True)
     return out
@@ -147,10 +194,12 @@ def main():
             existing = {v["id"]: v for v in videos.get("videos", [])}
             parsed = parse_atom_youtube(raw, existing)
             if parsed:
+                print(f"[sync] YouTube: {len(parsed)} vídeos al feed.")
                 videos["videos"] = parsed[:max_items]
                 videos["updated"] = datetime.now(timezone.utc).date().isoformat()
                 save_json(data_dir / "videos.json", videos, dry)
-            else: print("[sync] El feed de YouTube no contenia vídeos vàlids.", file=sys.stderr)
+            else:
+                print(f"[sync] El feed de YouTube no contenia vídeos vàlids. Primeros 300 bytes: {raw[:300]!r}", file=sys.stderr)
         except Exception as e: print(f"[sync] Feed de YouTube invàlid ({e}).", file=sys.stderr)
 
     # Novetats automàtiques: darrer episodi + darrer vídeo.
