@@ -16,7 +16,7 @@
 | Vídeos: destacado + rejilla con reproductor YouTube, filtros y buscador | ✅ |
 | Novedades: editoriales (`data/news.json`) + automáticas (último podcast/vídeo) | ✅ |
 | App Film Info: sección con botón a Google Play (pendiente de tu enlace real) | ✅ |
-| Contacto: formulario con anti-spam; abre tu correo o Formspree si lo conectas | ✅ |
+| Contacto + newsletter: backend gratuito Google Sheets + Apps Script (sin Formspree); el contacto se envía directo desde tu Gmail | ✅ |
 | Newsletter: suscripción + script `scripts/newsletter.py` (dry-run por defecto) | ✅ |
 | Automatización: GitHub Actions sincroniza RSS y despliega la web | ✅ |
 
@@ -89,36 +89,72 @@ añádela en los tres.
 
 ---
 
-## 5. Contacto y newsletter sin backend (gratis)
+## 5. Contacto y newsletter: base de datos gratuita (Google Sheets) + envío directo
 
-### Formulario de contacto
-- **Sin configurar:** al enviar, se abre el correo del visitante con el mensaje
-  ya redactado. Funciona siempre, sin coste.
-- **Con Formspree (recomendado, gratis hasta 50 envíos/mes):**
-  1. Crea una cuenta en [formspree.io](https://formspree.io) y un formulario.
-  2. Pega el endpoint (`https://formspree.io/f/xxxxxxx`) en `formspreeEndpoint`
-     de `js/config.js`. El formulario empezará a enviarte los mensajes por correo.
+Ya **no necesitas Formspree**. Todo va a una **Google Sheet gratuita**
+(pestañas *Suscriptores* y *Consultas*) a través de un **Apps Script**
+que incluye el repo en `backend/apps-script/Code.gs`. El formulario de
+contacto **envía el correo directamente** desde tu Gmail con `MailApp`
+(a `bojospelcine@gmail.com`, con «Responder» al visitante) y lo guarda
+en la hoja. La newsletter lee los suscriptores de esa misma hoja y
+envía **directamente desde el mismo Gmail**
+(`bojospelcine@gmail.com`) por SMTP. Brevo queda solo como respaldo.
 
-### Newsletter automática
-La web guarda las suscripciones en el navegador (modo demo). Para enviar de
-verdad, el plan es:
+### Paso 1 — Crear la base de datos (5 min, una sola vez)
 
-1. Recoge los correos en un **`subscribers.csv`** (capçalera: `email`) — por
-   ejemplo exportándolo de Formspree o de tu hoja de cálculo.
-2. El workflow **Newsletter** genera el boletín desde `data/news.json` +
-   último podcast/vídeo. Por defecto es **dry-run**: solo crea una vista
-   previa y **no envía nada**.
-3. Para enviar, añade en **Settings → Secrets and variables → Actions** los
-   secretos `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM`
-   (Gmail con contraseña de aplicación, o Brevo — ambos tienen nivel gratuito)
-   y ejecuta el workflow manualmente con *send = true*.
-4. **Cadencia:** el workflow está en `cron: "0 9 */7 * *"` = **cada 7 días**.
-   Cámbialo por `"0 9 */3 * *"` (cada 3 días) o `"0 9 * * 1"` (cada lunes).
-   Prueba local: `python3 scripts/newsletter.py` (vista previa, sin enviar).
+1. Con tu cuenta de Google, crea una **Google Sheet** nueva, p. ej.
+   «Bojos Pel Cine — Datos».
+2. **Extensiones → Apps Script** y pega el contenido de
+   `backend/apps-script/Code.gs` (sustituyendo el `Code.gs` vacío).
+3. Comprueba `OWNER_EMAIL` (debe ser tu correo de destino) y, si quieres,
+   `SPREADSHEET_ID` (el ID de la URL de la hoja). Si lo dejas vacío, se
+   usa la hoja vinculada al script.
+4. **Implementar → Nueva implementación → Aplicación web**:
+   - Descripción: «Bojos Pel Cine web»
+   - Ejecutar como: **tu cuenta**
+   - Quién tiene acceso: **Cualquiera** ← importante
+5. **Copiar URL** de la aplicación web.
 
-> Alternativa aún más simple: usa **Mailchimp / Brevo** con su formulario
-> embebido y pon su endpoint en `newsletterEndpoint` de `js/config.js`.
-> El código ya lo soporta.
+### Paso 2 — Conectar la web
+
+Pega esa URL en `js/config.js`:
+
+```js
+googleSheetsWebhookUrl: "https://script.google.com/macros/s/AKfyc…/exec",
+```
+
+Haz `git push`. Ya está: el formulario de contacto envía el correo
+directo y la newsletter se guarda en la pestaña *Suscriptores* (sin
+duplicados). Mientras la URL esté vacía, la web sigue en modo demo
+local (guarda en el navegador y abre el correo).
+
+### Paso 3 — Newsletter automática
+
+1. Crea una **contraseña de aplicación** de Gmail (solo una vez):
+   - Activa la **verificación en 2 pasos** en la cuenta
+     `bojospelcine@gmail.com` (myaccount.google.com → Seguridad).
+   - Ve a **Google → Seguridad → Contraseñas de aplicación** →
+     crea una (nombre: «Bojos Pel Cine newsletter»). Te dará un código
+     de **16 caracteres** (p. ej. `abcd efgh ijkl mnop`): úsalo tal cual,
+     sin espacios, como `SMTP_PASSWORD`. Nunca uses tu contraseña normal.
+2. En **Settings → Secrets and variables → Actions** crea:
+   - `NEWSLETTER_CSV_URL` = la URL del Paso 1 **+ `?format=csv&sheet=Suscriptores`**
+   - `SMTP_HOST` = `smtp.gmail.com`
+   - `SMTP_PORT` = `587`
+   - `SMTP_USER` = `bojospelcine@gmail.com`
+   - `SMTP_PASSWORD` = la contraseña de aplicación de 16 caracteres
+   - `MAIL_FROM` = `bojospelcine@gmail.com`
+   - (Opcional, solo respaldo) `BREVO_API_KEY` + `BREVO_SENDER_EMAIL`
+     si algún día quieres enviar más de ~500 correos/día.
+3. Ejecuta **Actions → Newsletter → Run workflow → send = true** para
+   probarla, o déjala en automático: el workflow está en
+   `cron: "0 9 */7 * *"` = **cada 7 días**. Cambia el cron por
+   `"0 9 */3 * *"` (cada 3 días) o `"0 9 * * 1"` (cada lunes).
+4. Por defecto es **dry-run**: genera `newsletter-preview.html` sin
+   enviar nada. Prueba local: `python3 scripts/newsletter.py`.
+
+> Sin datos en la hoja, `scripts/newsletter.py` también acepta un
+> `subscribers.csv` local como respaldo.
 
 ---
 

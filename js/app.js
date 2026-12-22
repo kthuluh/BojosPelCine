@@ -212,8 +212,19 @@
   const revealIO = new IntersectionObserver((entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); revealIO.unobserve(en.target); } }), { threshold: .12 });
   $$(".reveal").forEach((el) => revealIO.observe(el));
 
-  /* ---------- Formulari de contacte ---------- */
+  /* ---------- Backend gratuito: Google Sheets + Apps Script ---------- */
   function validEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
+  // POST JSON como text/plain (sin preflight CORS) al Web App de Apps
+  // Script. El servidor guarda en Sheets y envía el correo directo.
+  async function sendToSheets(type, payload) {
+    if (!CFG.googleSheetsWebhookUrl) return false;
+    await fetch(CFG.googleSheetsWebhookUrl, {
+      method: "POST", mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ type, lang, at: new Date().toISOString(), ...payload }),
+    });
+    return true;
+  }
   $("#contactForm").addEventListener("submit", async (ev) => {
     ev.preventDefault();
     const fd = new FormData(ev.target);
@@ -223,13 +234,12 @@
     if (!name || !validEmail(email) || !text) { msg.className = "form__msg err"; msg.textContent = t("contact.err"); return; }
     const subjectLabel = $("#contactSubject").selectedOptions[0].textContent;
     const body = `${text}\n\n— ${name} (${email})`;
-    if (CFG.formspreeEndpoint) {
-      try {
-        const r = await fetch(CFG.formspreeEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ name, email, subject: subjectLabel, message: text }) });
-        if (!r.ok) throw new Error("formspree");
-        msg.className = "form__msg ok"; msg.textContent = t("contact.ok"); ev.target.reset(); return;
-      } catch { /* cau al mode mailto */ }
-    }
+    // Envío directo: Apps Script guarda la consulta y envía el correo.
+    try {
+      if (await sendToSheets("contact", { name, email, subject: subjectLabel, message: text })) {
+        msg.className = "form__msg ok"; msg.textContent = t("contact.okSent"); ev.target.reset(); return;
+      }
+    } catch { /* cau al mode mailto */ }
     try { localStorage.setItem("bpc_contact_queue", JSON.stringify({ name, email, subject: subjectLabel, message: text, at: new Date().toISOString() })); } catch {}
     window.location.href = `mailto:${encodeURIComponent(CFG.contactEmail || "")}?subject=${encodeURIComponent("[Web] " + subjectLabel)}&body=${encodeURIComponent(body)}`;
     msg.className = "form__msg ok"; msg.textContent = t("contact.ok");
@@ -241,13 +251,12 @@
     const email = $("#nlEmail").value.trim();
     const msg = $("#nlMsg");
     if (!validEmail(email)) { msg.className = "form__msg err"; msg.textContent = t("newsletter.err"); return; }
-    if (CFG.newsletterEndpoint) {
-      try {
-        const r = await fetch(CFG.newsletterEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ email, source: "web" }) });
-        if (!r.ok) throw new Error("endpoint");
-        msg.className = "form__msg ok"; msg.textContent = t("newsletter.ok"); $("#nlEmail").value = ""; return;
-      } catch { /* cau al mode local */ }
-    }
+    // Suscripción directa: Apps Script la guarda en la hoja Suscriptores.
+    try {
+      if (await sendToSheets("newsletter", { email, source: "web" })) {
+        msg.className = "form__msg ok"; msg.textContent = t("newsletter.okSent"); $("#nlEmail").value = ""; return;
+      }
+    } catch { /* cau al mode local */ }
     try {
       const list = JSON.parse(localStorage.getItem("bpc_subscribers") || "[]");
       if (!list.includes(email)) list.push(email);

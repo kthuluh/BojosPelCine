@@ -1,7 +1,8 @@
 name: Newsletter (butlletí)
 # DRY-RUN per defecte: genera newsletter-preview.html i no envia res.
-# Per enviar de veritat: posa els secrets SMTP_* i canvia
-# SEND_NEWSLETTER a "1" (vegeu GUIA_DESPLEGAMENT.md).
+# Per enviar de veritat: posa els secrets NEWSLETTER_CSV_URL i
+# (BREVO_API_KEY + BREVO_SENDER_EMAIL, recomanat) o SMTP_* (vegeu
+# GUIA_DESPLEGAMENT.md §5), i executa el workflow amb send=true.
 # Cadència: cada 7 dies. Canvia el cron per enviar cada X dies
 # (ex.: "0 9 */3 * *" = cada 3 dies; "0 9 * * 1" = cada dilluns).
 on:
@@ -10,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       send:
-        description: "Enviar de veritat? (requereix secrets SMTP)"
+        description: "Enviar de veritat? (requereix secrets NEWSLETTER_CSV_URL i BREVO/SMTP)"
         type: boolean
         default: false
 permissions:
@@ -24,6 +25,9 @@ jobs:
         with: { python-version: "3.12" }
       - env:
           SEND_NEWSLETTER: ${{ (github.event.inputs.send == 'true' && '1') || '0' }}
+          NEWSLETTER_CSV_URL: ${{ secrets.NEWSLETTER_CSV_URL }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
