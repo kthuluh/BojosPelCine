@@ -21,13 +21,13 @@ window.BPC_CONFIG = {
   // --- Contacte ---
   // ⚠️ CANVIA per un correu real vostre. Mentre sigui aquest,
   // el formulari obrirà el vostre gestor de correu (mailto:).
-  contactEmail: "hola@bojospelcine.cat",
+  contactEmail: "bojospelcine@gmail.com",
 
   // --- App Film Info (Android) ---
   // ⚠️ CANVIA per l'enllaç REAL de la vostra fitxa de Google Play
   // (ex.: https://play.google.com/store/apps/details?id=LA_TEVA_APP).
   // Ara mateix apunta a una cerca perquè ningú torni un 404.
-  appPlayUrl: "https://play.google.com/store/search?q=Film%20Info&c=apps",
+  appPlayUrl: "https://play.google.com/store/apps/details?id=com.filminfo.app&hl=es",
 
   // --- Formulari de contacte / newsletter sense backend ---
   // Opció gratuïta: crea un formulari a https://formspree.io i posa
@@ -42,5 +42,5 @@ window.BPC_CONFIG = {
   // Per trobar-lo: obre youtube.com/@bojospelcine, fes clic a «RSS»,
   // o inspecciona la pàgina i cerca channel_id. Deixa buit si no
   // vols fer-ho: la web continuarà funcionant amb data/videos.json.
-  youtubeChannelId: "",
+  youtubeChannelId: "https://www.youtube.com/feeds/videos.xml?channel_id=UCKGXProxR-FbaI3k9IohKeg",
 };
