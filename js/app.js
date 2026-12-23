@@ -133,10 +133,13 @@
   /* ---------- Novetats ---------- */
   function renderNews() {
     const grid = $("#newsGrid"); if (!grid) return;
+    const today = new Date().toISOString().slice(0, 10);
     const items = [];
     (state.news.auto || []).forEach((n) => items.push({ ...n, auto: true }));
-    (state.news.manual || []).forEach((n) => items.push({ ...n, auto: false }));
+    // Les novetats manuals caduquen: si tenen «expires» i ja ha passat, no es mostren.
+    (state.news.manual || []).filter((n) => !n.expires || n.expires >= today).forEach((n) => items.push({ ...n, auto: false }));
     items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    if (!items.length) { grid.innerHTML = `<p class="empty">${esc(t("news.empty"))}</p>`; return; }
     grid.innerHTML = items.slice(0, 6).map((n) => `
       <article class="ncard">
         <div class="pcard__meta"><span class="tag">${esc(n.auto ? t("news.auto") : t("news.manual"))}</span><span>${esc(locDate(n.date))}</span>${n.tag ? `<span>${esc(loc(n.tag))}</span>` : ""}</div>
@@ -155,12 +158,15 @@
     // Novetats automàtiques en directe: si data/news.json no les porta,
     // es deriven del darrer episodi i del darrer vídeo (mai trenca).
     if (!state.news.auto || !state.news.auto.length) {
+      // Mateixa lògica que scripts/sync_content.py: finestra de 90 dies,
+      // fins a 4 de cada font; si en queden menys de 2, els 2 més recents.
+      const cutoff = new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10);
+      const recent = (arr, n) => { const fresh = arr.filter((x) => (x.date || "") >= cutoff); return fresh.length >= 2 ? fresh.slice(0, n) : arr.slice(0, 2); };
       const auto = [];
-      const ep = state.podcasts[0];
-      if (ep) auto.push({ id: "auto-podcast-" + ep.id, date: ep.date, tag: { ca: "Podcast", es: "Podcast", en: "Podcast" }, title: ep.title, description: ep.description, url: ep.ivoox_url || ep.spotify_url, url_label: { ca: "Escoltar", es: "Escuchar", en: "Listen" } });
-      const vd = state.videos[0];
-      if (vd) auto.push({ id: "auto-video-" + vd.id, date: vd.date, tag: { ca: "YouTube", es: "YouTube", en: "YouTube" }, title: vd.title, description: vd.description, url: "https://www.youtube.com/watch?v=" + vd.id, url_label: { ca: "Mira el vídeo", es: "Ver el vídeo", en: "Watch the video" } });
-      state.news.auto = auto;
+      recent(state.podcasts, 4).forEach((ep) => auto.push({ id: "auto-podcast-" + ep.id, date: ep.date, tag: { ca: "Podcast", es: "Podcast", en: "Podcast" }, title: ep.title, description: ep.description, url: ep.ivoox_url || ep.spotify_url, url_label: { ca: "Escoltar", es: "Escuchar", en: "Listen" } }));
+      recent(state.videos, 4).forEach((vd) => auto.push({ id: "auto-video-" + vd.id, date: vd.date, tag: { ca: "YouTube", es: "YouTube", en: "YouTube" }, title: vd.title, description: vd.description, url: "https://www.youtube.com/watch?v=" + vd.id, url_label: { ca: "Mira el vídeo", es: "Ver el vídeo", en: "Watch the video" } }));
+      auto.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+      state.news.auto = auto; // El mateix episodi a iVoox i a YouTube és intencional.
     }
     renderAll();
   }

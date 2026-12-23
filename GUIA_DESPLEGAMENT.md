@@ -63,10 +63,22 @@ El resto (Spotify, iVoox, Instagram, YouTube) ya está verificado.
 
 ## 4. Mantenimiento diario: casi ninguno
 
-### Añadir una novedad
+### Novedades automáticas (diarias)
+Cada día a las 08:00 UTC el workflow **Sincronizar podcast y vídeos**
+regenera el bloque `auto` de **`data/news.json`** con los episodios de
+iVoox y los vídeos de YouTube de los **últimos 90 días** (hasta 4 de
+cada fuente; si quedan menos de 2, los 2 más recientes). No hace falta
+tocarlo: si publicas un episodio o vídeo, aparece en Novedades al día
+siguiente como máximo. La ventana se ajusta con `news_window_days` en
+`config/feeds.json`. Instagram no tiene RSS: sus publicaciones entran
+como vídeo cuando las cruzas como Short, o añádelas a mano (abajo).
+
+### Añadir una novedad manual
 Edita **`data/news.json` → `manual`**: copia un bloque, cambia `id`, `date`,
 `título` y `description` (en `ca`/`es`/`en`; si falta alguna, se usa el catalán),
 `url` y `url_label`. Guarda y haz `git push`. La web la muestra sola.
+Puedes añadir también `"expires": "2027-02-01"` para que la novedad
+**desaparezca automáticamente** al pasar esa fecha.
 
 ### Podcast y vídeos automáticos
 Cada día a las 08:00 UTC el workflow **Sincronizar podcast y vídeos** ejecuta

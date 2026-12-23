@@ -202,14 +202,22 @@ def main():
                 print(f"[sync] El feed de YouTube no contenia vídeos vàlids. Primeros 300 bytes: {raw[:300]!r}", file=sys.stderr)
         except Exception as e: print(f"[sync] Feed de YouTube invàlid ({e}).", file=sys.stderr)
 
-    # Novetats automàtiques: darrer episodi + darrer vídeo.
+    # Novetats automàtiques: episodis i vídeos recents (finestra de
+    # 90 dies). Si la finestra queda curta, els 2 més recents de cada
+    # font perquè la secció no quedi buida en períodes de calma.
+    window_days = int(cfg.get("news_window_days", 90))
+    cutoff = (datetime.now(timezone.utc).date() - timedelta(days=window_days)).isoformat()
+    def recent(items, n):
+        fresh = [x for x in items if (x.get("date") or "") >= cutoff]
+        return fresh[:n] if len(fresh) >= 2 else items[:2]
     auto = []
-    if podcasts.get("episodes"):
-        ep = podcasts["episodes"][0]
-        auto.append({"id": "auto-podcast-" + ep["id"], "date": ep["date"], "tag": {"ca": "Podcast", "es": "Podcast", "en": "Podcast"}, "title": ep["title"], "description": ep["description"], "url": ep.get("ivoox_url", ""), "url_label": {"ca": "Escoltar", "es": "Escuchar", "en": "Listen"}})
-    if videos.get("videos"):
-        vd = videos["videos"][0]
+    for ep in recent(podcasts.get("episodes", []), 4):
+        auto.append({"id": "auto-podcast-" + ep["id"], "date": ep["date"], "tag": {"ca": "Podcast", "es": "Podcast", "en": "Podcast"}, "title": ep["title"], "description": ep["description"], "url": ep.get("ivoox_url", ep.get("spotify_url", "")), "url_label": {"ca": "Escoltar", "es": "Escuchar", "en": "Listen"}})
+    for vd in recent(videos.get("videos", []), 4):
         auto.append({"id": "auto-video-" + vd["id"], "date": vd["date"], "tag": {"ca": "YouTube", "es": "YouTube", "en": "YouTube"}, "title": vd["title"], "description": vd["description"], "url": "https://www.youtube.com/watch?v=" + vd["id"], "url_label": {"ca": "Mira el vídeo", "es": "Ver el vídeo", "en": "Watch the video"}})
+    auto.sort(key=lambda x: x.get("date", ""), reverse=True)
+    # Nota: el mateix episodi pot aparèixer a iVoox i a YouTube — és
+    # intencional (cada plataforma té el seu enllaç), no es filtra.
     if auto:
         news["auto"] = auto
         news["updated"] = datetime.now(timezone.utc).date().isoformat()

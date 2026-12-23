@@ -1,10 +1,11 @@
 {
   "updated": "2026-12-22",
-  "_comment": "«manual»: edita aquest bloc per publicar una novetat (copia un element i canvia els camps). «auto»: el generen scripts/sync_content.py a partir del darrer podcast i vídeo; la web també els deriva en directe si falta. Els camps title/description accepten ca/es/en i cauen a ca.",
+  "_comment": "«manual»: edita aquest bloc per publicar una novetat (copia un element i canvia els camps). Pots afegir «expires»: «2027-02-01» perquè desaparegui sola quan passi la data. «auto»: el genera scripts/sync_content.py cada dia amb els episodis i vídeos dels últims 90 dies (fins a 4 de cada font; si en queden menys de 2, els 2 més recents). Els camps title/description accepten ca/es/en i cauen a ca.",
   "manual": [
     {
       "id": "temporada-7",
-      "date": "2026-08-01",
+      "date": "2026-10-01",
+      "expires": "2027-02-01",
       "tag": {
         "ca": "Podcast",
         "es": "Podcast",
@@ -28,33 +29,9 @@
       }
     },
     {
-      "id": "san-sebastian-2025",
-      "date": "2025-09-15",
-      "tag": {
-        "ca": "Festival",
-        "es": "Festival",
-        "en": "Festival"
-      },
-      "title": {
-        "ca": "Estem al Festival de San Sebastián 2025",
-        "es": "Estamos en el Festival de San Sebastián 2025",
-        "en": "We are at the San Sebastián Film Festival 2025"
-      },
-      "description": {
-        "ca": "Ja estem al festival de San Sebastián: entrevistes, vídeos curts i molta cinta. Segueix-nos a Instagram i YouTube per no perdre't res.",
-        "es": "Ya estamos en el festival de San Sebastián: entrevistas, vídeos cortos y mucha cinta. Síguenos en Instagram y YouTube para no perderte nada.",
-        "en": "We are at the San Sebastián festival: interviews, short videos and lots of footage. Follow us on Instagram and YouTube so you miss nothing."
-      },
-      "url": "https://www.youtube.com/@bojospelcine",
-      "url_label": {
-        "ca": "Veure els vídeos",
-        "es": "Ver los vídeos",
-        "en": "Watch the videos"
-      }
-    },
-    {
       "id": "app-film-info",
-      "date": "2025-06-01",
+      "date": "2026-12-22",
+      "expires": "2027-03-01",
       "tag": {
         "ca": "App",
         "es": "App",
@@ -70,7 +47,7 @@
         "es": "Nuestra app para Android te permite guardar películas, valorarlas, consultar fichas y ver tráilers. Descárgala y ponte loco (y loca) de cine.",
         "en": "Our Android app lets you save films, rate them, check credits and watch trailers. Download it and go mad for film."
       },
-      "url": "https://play.google.com/store/search?q=Film%20Info&c=apps",
+      "url": "https://play.google.com/store/apps/details?id=com.filminfo.app&hl=es",
       "url_label": {
         "ca": "Anar a Google Play",
         "es": "Ir a Google Play",
@@ -79,6 +56,56 @@
     }
   ],
   "auto": [
+    {
+      "id": "auto-video-E9wCggPAuUU",
+      "date": "2026-11-27",
+      "tag": {
+        "ca": "YouTube",
+        "es": "YouTube",
+        "en": "YouTube"
+      },
+      "title": {
+        "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia.",
+        "es": "",
+        "en": ""
+      },
+      "url": "https://www.youtube.com/watch?v=E9wCggPAuUU",
+      "url_label": {
+        "ca": "Mira el vídeo",
+        "es": "Ver el vídeo",
+        "en": "Watch the video"
+      }
+    },
+    {
+      "id": "auto-video-YpA3bhxi2sw",
+      "date": "2026-11-07",
+      "tag": {
+        "ca": "YouTube",
+        "es": "YouTube",
+        "en": "YouTube"
+      },
+      "title": {
+        "ca": "Caye Casas amb Bojos pel cine al TerrorMolins",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Xerrem des del Festival de cinema TerrorMolins amb el director de cinema Caye Casas sobre el seu curtmetratge Amor de Padre que podrem veure a la gala inaugural de la 45a edició del Festival.",
+        "es": "",
+        "en": ""
+      },
+      "url": "https://www.youtube.com/watch?v=YpA3bhxi2sw",
+      "url_label": {
+        "ca": "Mira el vídeo",
+        "es": "Ver el vídeo",
+        "en": "Watch the video"
+      }
+    },
     {
       "id": "auto-podcast-podcast-2-temporada-7-especial-sitges-amb-el-jordi-bakero-de-2026-11-03",
       "date": "2026-11-03",
@@ -105,28 +132,78 @@
       }
     },
     {
-      "id": "auto-video-E9wCggPAuUU",
-      "date": "2026-11-27",
+      "id": "auto-video-BgWBqCM95dY",
+      "date": "2026-11-03",
       "tag": {
         "ca": "YouTube",
         "es": "YouTube",
         "en": "YouTube"
       },
       "title": {
-        "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia",
+        "ca": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria.",
         "es": "",
         "en": ""
       },
       "description": {
-        "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia.",
+        "ca": "Parlem del que hem vist a Sitges amb el Jordi Bakero com a convidat. Us expliquem que és el que més ens ha agradat i el que menys. Us recomanem el que creiem que s'ha d'anar a veure quan s'estreni. La Maria ens explica algunes curiositats molt interessants del festival de Sitges. Esperem que us agradi i el gaudiu tant com nosaltres fent-lo.",
         "es": "",
         "en": ""
       },
-      "url": "https://www.youtube.com/watch?v=E9wCggPAuUU",
+      "url": "https://www.youtube.com/watch?v=BgWBqCM95dY",
       "url_label": {
         "ca": "Mira el vídeo",
         "es": "Ver el vídeo",
         "en": "Watch the video"
+      }
+    },
+    {
+      "id": "auto-video-amXrLbBbC3I",
+      "date": "2026-10-18",
+      "tag": {
+        "ca": "YouTube",
+        "es": "YouTube",
+        "en": "YouTube"
+      },
+      "title": {
+        "ca": "Entrevista amb David Pujol, director de la sèrie Gènesi",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Aprofitant el Festival de Cinema de San Sebastián vam quedar amb el David Pujol per parlar de la sèrie Gènesi que l'ha petat a 3CAT i que la petarà a Netflix.",
+        "es": "",
+        "en": ""
+      },
+      "url": "https://www.youtube.com/watch?v=amXrLbBbC3I",
+      "url_label": {
+        "ca": "Mira el vídeo",
+        "es": "Ver el vídeo",
+        "en": "Watch the video"
+      }
+    },
+    {
+      "id": "auto-podcast-podcast-1-temporada-7-estiu-2026-i-festival-de-sant-sebastia-2026-10-01",
+      "date": "2026-10-01",
+      "tag": {
+        "ca": "Podcast",
+        "es": "Podcast",
+        "en": "Podcast"
+      },
+      "title": {
+        "ca": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian",
+        "es": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian",
+        "en": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian"
+      },
+      "description": {
+        "ca": "Tornem, després d'una temporadeta parats hi tornem. Volem ser-hi per explicar-vos el que anem veient un cop al mes. Així que mantindrem la regularitat i cada mes us portarem un nou \"podcast\" amb les nostres opinions i impressions sobre el que hem vist. També inclourem alguna entrevista sempre que ens sigui possible.\n\nAquest mes us parlem del que em visa aquest estiu i en Cendrowsky ens explica les seves aventures pel festival de San Sebastián, al final us deixem amb l'entrevista al David Pujol director de Gènesi, la nova sèries sobre El Bulli que teniu a 3Cat. Esperem que gaudiu tant com nosal",
+        "es": "",
+        "en": ""
+      },
+      "url": "https://www.ivoox.com/podcast-1-temporada-7-estiu-2026-i-festival-audios-mp3_rf_181521924_1.html",
+      "url_label": {
+        "ca": "Escoltar",
+        "es": "Escuchar",
+        "en": "Listen"
       }
     }
   ]
