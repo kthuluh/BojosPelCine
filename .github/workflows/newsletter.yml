@@ -7,13 +7,13 @@ name: Newsletter (butlletí)
 # (ex.: "0 9 */3 * *" = cada 3 dies; "0 9 * * 1" = cada dilluns).
 on:
   schedule:
-    - cron: "0 9 */7 * *"
+    - cron: "0 9 * * 1"
   workflow_dispatch:
     inputs:
       send:
         description: "Enviar de veritat? (requereix secrets NEWSLETTER_CSV_URL i BREVO/SMTP)"
         type: boolean
-        default: false
+        default: true
 permissions:
   contents: read
 jobs:
