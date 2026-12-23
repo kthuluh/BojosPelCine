@@ -132,6 +132,31 @@
       }
     },
     {
+      "id": "auto-video-BgWBqCM95dY",
+      "date": "2026-11-03",
+      "tag": {
+        "ca": "YouTube",
+        "es": "YouTube",
+        "en": "YouTube"
+      },
+      "title": {
+        "ca": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria.",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Parlem del que hem vist a Sitges amb el Jordi Bakero com a convidat. Us expliquem que és el que més ens ha agradat i el que menys. Us recomanem el que creiem que s'ha d'anar a veure quan s'estreni. La Maria ens explica algunes curiositats molt interessants del festival de Sitges. Esperem que us agradi i el gaudiu tant com nosaltres fent-lo.",
+        "es": "",
+        "en": ""
+      },
+      "url": "https://www.youtube.com/watch?v=BgWBqCM95dY",
+      "url_label": {
+        "ca": "Mira el vídeo",
+        "es": "Ver el vídeo",
+        "en": "Watch the video"
+      }
+    },
+    {
       "id": "auto-video-amXrLbBbC3I",
       "date": "2026-10-18",
       "tag": {

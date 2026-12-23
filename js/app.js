@@ -166,13 +166,7 @@
       recent(state.podcasts, 4).forEach((ep) => auto.push({ id: "auto-podcast-" + ep.id, date: ep.date, tag: { ca: "Podcast", es: "Podcast", en: "Podcast" }, title: ep.title, description: ep.description, url: ep.ivoox_url || ep.spotify_url, url_label: { ca: "Escoltar", es: "Escuchar", en: "Listen" } }));
       recent(state.videos, 4).forEach((vd) => auto.push({ id: "auto-video-" + vd.id, date: vd.date, tag: { ca: "YouTube", es: "YouTube", en: "YouTube" }, title: vd.title, description: vd.description, url: "https://www.youtube.com/watch?v=" + vd.id, url_label: { ca: "Mira el vídeo", es: "Ver el vídeo", en: "Watch the video" } }));
       auto.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-      // Deduplicar: el mateix episodi a iVoox i a YouTube, una sola vegada.
-      const seen = new Set();
-      state.news.auto = auto.filter((n) => {
-        const norm = (loc(n.title) || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 40);
-        if (!norm || seen.has(norm)) return false;
-        seen.add(norm); return true;
-      });
+      state.news.auto = auto; // El mateix episodi a iVoox i a YouTube és intencional.
     }
     renderAll();
   }

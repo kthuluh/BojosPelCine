@@ -216,15 +216,8 @@ def main():
     for vd in recent(videos.get("videos", []), 4):
         auto.append({"id": "auto-video-" + vd["id"], "date": vd["date"], "tag": {"ca": "YouTube", "es": "YouTube", "en": "YouTube"}, "title": vd["title"], "description": vd["description"], "url": "https://www.youtube.com/watch?v=" + vd["id"], "url_label": {"ca": "Mira el vídeo", "es": "Ver el vídeo", "en": "Watch the video"}})
     auto.sort(key=lambda x: x.get("date", ""), reverse=True)
-    # Deduplicar: el mateix episodi publicat a iVoox i a YouTube es
-    # mostra una sola vegada (prioritat al de podcast, amb àudio).
-    seen_norm = set()
-    deduped = []
-    for item in auto:
-        norm = re.sub(r"[^a-z0-9]+", " ", (item.get("title", {}).get("ca") or "").lower()).strip()[:40]
-        if norm and norm in seen_norm: continue
-        seen_norm.add(norm); deduped.append(item)
-    auto = deduped
+    # Nota: el mateix episodi pot aparèixer a iVoox i a YouTube — és
+    # intencional (cada plataforma té el seu enllaç), no es filtra.
     if auto:
         news["auto"] = auto
         news["updated"] = datetime.now(timezone.utc).date().isoformat()
