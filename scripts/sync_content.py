@@ -4,8 +4,9 @@
 Llegeix config/feeds.json i actualitza:
   data/podcasts.json  — des del RSS de iVoox (si hi ha feed)
   data/videos.json   — des del feed Atom de YouTube (channel_id)
-  data/news.json     — regenera el bloc «auto» amb el darrer
-                       episodi i el darrer vídeo.
+  data/news.json     — regenera el bloc «auto» amb els episodis i
+                       vídeos dels darrers `news_window_days` dies
+                       (defecte: 90; vegeu config/feeds.json).
 
 SEGURETAT: si un feed no respon o és invàlid, el script NO toca
 aquest fitxer i acaba amb codi 0. La web mai es trenca per una
@@ -18,7 +19,7 @@ Variables d'entorn (prioritat sobre config/feeds.json):
 """
 import json, os, re, ssl, sys, unicodedata
 import urllib.request, xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -136,19 +137,37 @@ def parse_rss_podcasts(data, existing):
     out.sort(key=lambda e: e["date"], reverse=True)
     return out
 
+def _local_text(elem, name):
+    """Text del primer fill amb aquest nom local, ignorant el namespace.
+
+    El feed de YouTube declara yt="http://www.youtube.com/xml/schemas/2015";
+    buscar per URI exacta va trencar-se quan YouTube va canviar el namespace
+    (no trobava cap videoId i descartava totes les entrades).
+    """
+    for child in elem:
+        if child.tag.rsplit("}", 1)[-1] == name:
+            return child.text.strip() if child.text else ""
+    return ""
+
+def _desc_text(entry):
+    """<media:description> (dins <media:group>) o, si no, <summary>."""
+    for el in entry.iter():
+        if el.tag.rsplit("}", 1)[-1] == "description" and el.text and el.text.strip():
+            return el.text.strip()
+    return _local_text(entry, "summary")
+
 def parse_atom_youtube(data, existing):
-    NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/feeds/2005"}
     root = ET.fromstring(data)
     out = []
-    for e in root.findall("a:entry", NS):
-        vid = e.findtext("yt:videoId", namespaces=NS) or ""
-        title = e.findtext("a:title", namespaces=NS) or ""
+    for e in root:
+        if e.tag.rsplit("}", 1)[-1] != "entry": continue
+        vid = _local_text(e, "videoId")
+        title = _local_text(e, "title")
         if not vid or not title: continue
-        date = parse_date(e.findtext("a:published", namespaces=NS) or "") or datetime.now(timezone.utc).date().isoformat()
+        date = parse_date(_local_text(e, "published")) or datetime.now(timezone.utc).date().isoformat()
         old = existing.get(vid) or {}
-        # Descripció real del feed (la darrera <media:description> / <a:summary> si existeix)
-        desc_el = e.find("{http://search.yahoo.com/mrss/}description")
-        desc = desc_el.text.strip() if desc_el is not None and desc_el.text else ""
+        # Descripció real del feed (media:description / summary si existeix)
+        desc = _desc_text(e)
         category = guess_category(title)
         if category == "podcast" and old.get("category") in ("entrevista", "short") and old.get("title", {}).get("ca") == title:
             category = old["category"]  # conserva una categoria manual si el títol no canvia
@@ -205,23 +224,29 @@ def main():
     # Novetats automàtiques: episodis i vídeos recents (finestra de
     # 90 dies). Si la finestra queda curta, els 2 més recents de cada
     # font perquè la secció no quedi buida en períodes de calma.
-    window_days = int(cfg.get("news_window_days", 90))
-    cutoff = (datetime.now(timezone.utc).date() - timedelta(days=window_days)).isoformat()
-    def recent(items, n):
-        fresh = [x for x in items if (x.get("date") or "") >= cutoff]
-        return fresh[:n] if len(fresh) >= 2 else items[:2]
-    auto = []
-    for ep in recent(podcasts.get("episodes", []), 4):
-        auto.append({"id": "auto-podcast-" + ep["id"], "date": ep["date"], "tag": {"ca": "Podcast", "es": "Podcast", "en": "Podcast"}, "title": ep["title"], "description": ep["description"], "url": ep.get("ivoox_url", ep.get("spotify_url", "")), "url_label": {"ca": "Escoltar", "es": "Escuchar", "en": "Listen"}})
-    for vd in recent(videos.get("videos", []), 4):
-        auto.append({"id": "auto-video-" + vd["id"], "date": vd["date"], "tag": {"ca": "YouTube", "es": "YouTube", "en": "YouTube"}, "title": vd["title"], "description": vd["description"], "url": "https://www.youtube.com/watch?v=" + vd["id"], "url_label": {"ca": "Mira el vídeo", "es": "Ver el vídeo", "en": "Watch the video"}})
-    auto.sort(key=lambda x: x.get("date", ""), reverse=True)
-    # Nota: el mateix episodi pot aparèixer a iVoox i a YouTube — és
-    # intencional (cada plataforma té el seu enllaç), no es filtra.
-    if auto:
-        news["auto"] = auto
-        news["updated"] = datetime.now(timezone.utc).date().isoformat()
-        save_json(data_dir / "news.json", news, dry)
+    # Protegit per un try/except: un error aquí no ha d'impedir que
+    # es desin podcasts/vídeos ni fer fallar el workflow (la web
+    # conserva les novetats anteriors).
+    try:
+        window_days = int(cfg.get("news_window_days", 90))
+        cutoff = (datetime.now(timezone.utc).date() - timedelta(days=window_days)).isoformat()
+        def recent(items, n):
+            fresh = [x for x in items if (x.get("date") or "") >= cutoff]
+            return fresh[:n] if len(fresh) >= 2 else items[:2]
+        auto = []
+        for ep in recent(podcasts.get("episodes", []), 4):
+            auto.append({"id": "auto-podcast-" + ep["id"], "date": ep["date"], "tag": {"ca": "Podcast", "es": "Podcast", "en": "Podcast"}, "title": ep["title"], "description": ep["description"], "url": ep.get("ivoox_url", ep.get("spotify_url", "")), "url_label": {"ca": "Escoltar", "es": "Escuchar", "en": "Listen"}})
+        for vd in recent(videos.get("videos", []), 4):
+            auto.append({"id": "auto-video-" + vd["id"], "date": vd["date"], "tag": {"ca": "YouTube", "es": "YouTube", "en": "YouTube"}, "title": vd["title"], "description": vd["description"], "url": "https://www.youtube.com/watch?v=" + vd["id"], "url_label": {"ca": "Mira el vídeo", "es": "Ver el vídeo", "en": "Watch the video"}})
+        auto.sort(key=lambda x: x.get("date", ""), reverse=True)
+        # Nota: el mateix episodi pot aparèixer a iVoox i a YouTube — és
+        # intencional (cada plataforma té el seu enllaç), no es filtra.
+        if auto:
+            news["auto"] = auto
+            news["updated"] = datetime.now(timezone.utc).date().isoformat()
+            save_json(data_dir / "news.json", news, dry)
+    except Exception as e:
+        print(f"[sync] ATENCIÓ: no s'han pogut regenerar les novetats ({e}). Es conserva news.json actual.", file=sys.stderr)
     print("[sync] Fet. Si no hi havia feeds, els JSON actuals s'han conservat.")
 
 if __name__ == "__main__":
