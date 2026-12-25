@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python3 scripts/sync_content.py
+      - run: python3 -u scripts/sync_content.py
       - name: Desar canvis si n'hi ha
         run: |
           git config user.name "BojosPelCine bot"
