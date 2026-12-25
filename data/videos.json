@@ -1,109 +1,229 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "source": "feed RSS de YouTube (channel_id UCKGXProxR-FbaI3k9IohKeg) — sincronitzat amb scripts/sync_content.py",
   "videos": [
     {
       "id": "E9wCggPAuUU",
-      "title": { "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia", "es": "", "en": "" },
-      "description": { "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia.", "es": "", "en": "" },
+      "title": {
+        "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Entrevista amb l'Óscar Pardo on parlem sobre Nicolas Cage i la filosofia.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-11-27",
       "category": "entrevista"
     },
     {
       "id": "YpA3bhxi2sw",
-      "title": { "ca": "Caye Casas amb Bojos pel cine al TerrorMolins", "es": "", "en": "" },
-      "description": { "ca": "Xerrem des del Festival de cinema TerrorMolins amb el director de cinema Caye Casas sobre el seu curtmetratge Amor de Padre que podrem veure a la gala inaugural de la 45a edició del Festival.", "es": "", "en": "" },
+      "title": {
+        "ca": "Caye Casas amb Bojos pel cine al TerrorMolins",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Xerrem des del Festival de cinema TerrorMolins amb el director de cinema Caye Casas sobre el seu curtmetratge Amor de Padre que podrem veure a la gala inaugural de la 45a edició del Festival",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-11-07",
       "category": "entrevista"
     },
     {
       "id": "BgWBqCM95dY",
-      "title": { "ca": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria.", "es": "", "en": "" },
-      "description": { "ca": "Parlem del que hem vist a Sitges amb el Jordi Bakero com a convidat. Us expliquem que és el que més ens ha agradat i el que menys. Us recomanem el que creiem que s'ha d'anar a veure quan s'estreni. La Maria ens explica algunes curiositats molt interessants del festival de Sitges. Esperem que us agradi i el gaudiu tant com nosaltres fent-lo.", "es": "", "en": "" },
+      "title": {
+        "ca": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria.",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Parlem del que hem vist a Sitges amb el Jordi Bakero com a convidat. Us expliquem que és el que més ens ha agradat i el que menys. Us recomanem el que creiem que s'ha d'anar a veure quan s'estreni. La Maria ens explica algunes curiositats molt interessants del festival de Sitges. Esperem que us agradi i el gaudiu tant com nosaltres fent-lo.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-11-03",
       "category": "podcast"
     },
     {
       "id": "amXrLbBbC3I",
-      "title": { "ca": "Entrevista amb David Pujol, director de la sèrie Gènesi", "es": "", "en": "" },
-      "description": { "ca": "Aprofitant el Festival de Cinema de San Sebastián vam quedar amb el David Pujol per parlar de la sèrie Gènesi que l'ha petat a 3CAT i que la petarà a Netflix.", "es": "", "en": "" },
+      "title": {
+        "ca": "Entrevista amb David Pujol, director de la sèrie Gènesi",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Aprofitant el Festival de Cinema de San Sebastián vam quedar amb el David Pujol per parlar de la sèrie Gènesi que l'ha petat a 3CAT i que la petarà a Netflix",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-10-18",
       "category": "entrevista"
     },
     {
       "id": "F5CHXR1kyR8",
-      "title": { "ca": "Episodi 1 temporada 7. Estiu 2026 i festival San Sebastián.", "es": "", "en": "" },
-      "description": { "ca": "Tornem, després d'una temporadeta parats hi tornem. Volem ser-hi per explicar-vos el que anem veient un cop al mes. Així que mantindrem la regularitat i cada mes us portarem un nou \"podcast\" amb les nostres opinions i impressions sobre el que hem vist. Aquest mes us parlem del que em visa aquest estiu i en Cendrowsky ens explica les seves aventures pel festival de San Sebastián, al final us deixem amb l'entrevista al David Pujol director de Gènesi, la nova sèries sobre El Bulli que teniu a 3Cat.", "es": "", "en": "" },
+      "title": {
+        "ca": "Episodi 1 temporada 7. Estiu 2026 i festival San Sebastián.",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Tornem, després d'una temporadeta parats hi tornem. Volem ser-hi per explicar-vos el que anem veient un cop al mes. Així que mantindrem la regularitat i cada mes us portarem un nou \"podcast\" amb les nostres opinions i impressions sobre el que hem vist. També inclourem alguna entrevista sempre que ens sigui possible.\n\nAquest mes us parlem del que em visa aquest estiu i en Cendrowsky ens explica les seves aventures pel festival de San Sebastián, al final us deixem amb l'entrevista al David Pujol director de Gènesi, la nova sèries sobre El Bulli que teniu a 3Cat. Esperem que gaudiu tant com nosal",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-10-01",
       "category": "podcast"
     },
     {
       "id": "-XgLCga0aB8",
-      "title": { "ca": "Entrevista Nuria Trifol directora doblatge", "es": "", "en": "" },
-      "description": { "ca": "Parlem amb la Nuria Trifol, directora de doblatge a SIK estudi de doblatge. Ens explica com funciona aquest món del doblatge en un estudi de doblatge, tota la feina que hi ha darrera el doblatge d'un film, quina és la feina d'una directora de doblatge, que és el que més li agrada a l'hora de treballar en aquest món... També veurem en que estan treballant en aquest moment. Un estudi de doblatge que ha doblat molts films, entre ells alguns animes com Guardians de la nit: tren infinit, Your name o One piece film: Red, pel·lícules com Sing Sing, the Quiet girl, la Trena o Parthenope entre moltes altres.", "es": "", "en": "" },
+      "title": {
+        "ca": "Entrevista Nuria Trifol directora doblatge",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Parlem amb la Nuria Trifol, directora de doblatge a SIK estudi de doblatge. Ens explica con funciona aquest món del doblatge en un estudi de doblatge, tota la feina que hi ha darrera el doblatge d'un film, quina és la feina d'una directora de doblatge,  que és el que més li agrada a l'hora de treballar en aquest món... També veure'm en que estan treballant en aquest moment. Un estudi de doblatge que ha doblat molts films, entre ells alguns animes com Guardians de la nit: tren infinit, Your name o One piece film: Red, pel·licules com Sing Sing, the Quiet girl, la Trena o Parthenope entre moltes",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-04-28",
       "category": "entrevista"
     },
     {
       "id": "Gz9dVv98VD4",
-      "title": { "ca": "Project Hail Mary, la Novia!, Send Help i Something very bad is going to happen", "es": "", "en": "" },
-      "description": { "ca": "Parlem de tres films i una sèrie. Us comento que m'han semblat les pel·lícules Project hail mary, la novia! i Send help i la serie algo terrible está a punto de suceder. Ja les he vist i us explico que hi trobo, perquè crec que s'han de veure, perquè val la pena veure-les i perquè si les veieu em dieu que en penseu i si esteu d'acord amb mi o no.", "es": "", "en": "" },
+      "title": {
+        "ca": "Project Hail Mary, la Novia!, Send Help i Something very bad is going to happen",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Parlem de tres films i una sèrie. Us comento que m'han semblat les pel·lícules Project hail mary, la novia! i Send help i la serie algo terrible está a punto de suceder. Ja les he vist i us explico que hi trobo, perquè crec que s'han de veure, perquè val la pena veure-les i perquè si les veieu em dieu que en penseu i si esteu d'acord amb mi o no.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-04-01",
       "category": "podcast"
     },
     {
       "id": "AQivTfPje5E",
-      "title": { "ca": "Entrevista Edgar Vidal, dissenyador de so, Studio 55.", "es": "", "en": "" },
-      "description": { "ca": "Entrevistem a l'Edgar Vidal, que ens parla del món del disseny del so. Des de Studio 55 ens explica en que consisteix el seu treball i com es desenvolupa. Escolteu com l'expert ens desgrana totes les caracteristiques de la seva feina i del seu dia a dia.", "es": "", "en": "" },
+      "title": {
+        "ca": "Entrevista Edgar Vidal, dissenyador de so, Studio 55.",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Entrevistem a l'Edgar Vidal, que ens parla del món del disseny del so. Des de Studio 55 ens explica en que consisteix el seu treball i com es desenvolupa. Escolteu com l'expert ens desgrana totes les caracteristiques de la seva feina i del seu dia a dia.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-03-22",
       "category": "entrevista"
     },
     {
       "id": "l0sZIlyLNV0",
-      "title": { "ca": "Oscars 2026", "es": "", "en": "" },
-      "description": { "ca": "Parlem de la cerimònia dels Oscars d'aquest 2026. La 98a edició. En la que \"Sinners\" \"los pecadores\" s'erigeix en la pel·lícula amb més nominacions de la història. Analitzaré algunes de les nominacions i faré les meves prediccions. Estareu d'acord amb el que dic? Encertaré en les meves apostes? Aviat sortirem de dubtes.", "es": "", "en": "" },
+      "title": {
+        "ca": "Oscars 2026",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Parlem de la cerimònia dels Oscars d'aquest 2026. La 98a edició. En la que \"Sinners\" \"los pecadores\" s'erigeix en la pel·lícula amb més nominacions de la història. Analitzaré algunes de les nominacions i faré les meves prediccions. Estareu d'acord amb el que dic? Encertaré en les meves apostes? Aviat sortirem de dubtes.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-03-13",
       "category": "podcast"
     },
     {
       "id": "4AXr8cJkxII",
-      "title": { "ca": "Entrevista a Sergi Estella, One Man Band", "es": "", "en": "" },
-      "description": { "ca": "Entrevistem el músic i creador Sergi Estella que ens explica que fa, com ho fa i que el mou a fer-ho. Com estima la música i com estima la vida i la música que l'envolta.", "es": "", "en": "" },
+      "title": {
+        "ca": "Entrevista a Sergi Estella, One Man Band",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Entrevistem el músic i creador Sergi Estella que ens explica que fa, com ho fa i que el mou a fer-ho. Com estima la música i com estima la vida i la música que l'envolta.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-02-26",
       "category": "entrevista"
     },
     {
       "id": "NVr1UozSKj0",
-      "title": { "ca": "#cinemanoir #bcn #cinemanegre", "es": "", "en": "" },
-      "description": { "ca": "#cinemanoir #bcn #cinemanegre", "es": "", "en": "" },
+      "title": {
+        "ca": "#cinemanoir #bcn #cinemanegre",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "#cinemanoir #bcn #cinemanegre",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-02-20",
       "category": "short"
     },
     {
       "id": "lHXMmdnV64I",
-      "title": { "ca": "#bojospelcine #berlinale #ravalejar", "es": "", "en": "" },
-      "description": { "ca": "#bojospelcine #berlinale #ravalejar", "es": "", "en": "" },
+      "title": {
+        "ca": "#bojospelcine #berlinale #ravalejar",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "#bojospelcine #berlinale #ravalejar",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-02-17",
       "category": "short"
     },
     {
       "id": "XE0K1yKcpE4",
-      "title": { "ca": "Entrevista Elisabet Casanovas", "es": "", "en": "" },
-      "description": { "ca": "Entrevistem a l'Elisabet Casanovas, ara que s'estrena El rastre del llop i parlem amb ella del film i de moltes altres coses que ha fet. També ens explica que és l'últim que ha vist i que li ha agradat. @RadioTordera1071 #ElisabetCasanovas #series #film #Elrastredelllopy", "es": "", "en": "" },
+      "title": {
+        "ca": "Entrevista Elisabet Casanovas",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Entrevistem a l'Elsiabet Casanovas, ara que s'estrena El rastre del llop i parlem amb ella del film i de moltes altres coses que ha fet. També ens explica que és l'últim que ha vist i que li ha agradat. @RadioTordera1071 #ElisabetCasanovas #series #film #Elrastredelllop",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-02-06",
       "category": "entrevista"
     },
     {
       "id": "QGOwM4FgX8Q",
-      "title": { "ca": "El rastre del llop - Entrevista amb Ángeles Hernández", "es": "", "en": "" },
-      "description": { "ca": "Entrevistem a la Directora del film que s'estrena aquest divendres 6 de febrer en cinemes Ángela Hernández.", "es": "", "en": "" },
+      "title": {
+        "ca": "El rastre del llop - Entrevista amb Ángeles Hernández",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Entrevistem a la Directora del film que s'estrena aquest divendres 6 de febrer en cinemes Ángela Hernández.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-02-05",
       "category": "entrevista"
     },
     {
       "id": "qKG0y8k_IlM",
-      "title": { "ca": "NO MERCY", "es": "", "en": "" },
-      "description": { "ca": "Us parlo de la nova pel·lícula del Timur Bermanbetov, Sin Piedad amb el Chris Pratt i la Rebecca Fergusson. Un thriller ambientat en un futur on tots els crims són jutjats per una IA que te accés a tots els recursos que necessita i on els processats són posats davant seu i tenen 90 minuts.", "es": "", "en": "" },
+      "title": {
+        "ca": "NO MERCY",
+        "es": "",
+        "en": ""
+      },
+      "description": {
+        "ca": "Us parlo de la nova pel·lícula del Timur Bermanbetov, Sin Piedad amb el Chris Pratt i la Rebecca Fergusson. Un thriller ambientat en un futur on tots els crims són jutjats per una IA que te accés a tots els recursos que necessita i on els processats són posats davant seu i tenen 90 minuts i tots aquests recursos per demostrar la seva innocència.",
+        "es": "",
+        "en": ""
+      },
       "date": "2026-01-30",
       "category": "podcast"
     }

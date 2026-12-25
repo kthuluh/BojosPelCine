@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "_comment": "«manual»: edita aquest bloc per publicar una novetat (copia un element i canvia els camps). Pots afegir «expires»: «2027-02-01» perquè desaparegui sola quan passi la data. «auto»: el genera scripts/sync_content.py cada dia amb els episodis i vídeos dels últims 90 dies (fins a 4 de cada font; si en queden menys de 2, els 2 més recents). Els camps title/description accepten ca/es/en i cauen a ca.",
   "manual": [
     {
@@ -95,7 +95,7 @@
         "en": ""
       },
       "description": {
-        "ca": "Xerrem des del Festival de cinema TerrorMolins amb el director de cinema Caye Casas sobre el seu curtmetratge Amor de Padre que podrem veure a la gala inaugural de la 45a edició del Festival.",
+        "ca": "Xerrem des del Festival de cinema TerrorMolins amb el director de cinema Caye Casas sobre el seu curtmetratge Amor de Padre que podrem veure a la gala inaugural de la 45a edició del Festival",
         "es": "",
         "en": ""
       },
@@ -170,7 +170,7 @@
         "en": ""
       },
       "description": {
-        "ca": "Aprofitant el Festival de Cinema de San Sebastián vam quedar amb el David Pujol per parlar de la sèrie Gènesi que l'ha petat a 3CAT i que la petarà a Netflix.",
+        "ca": "Aprofitant el Festival de Cinema de San Sebastián vam quedar amb el David Pujol per parlar de la sèrie Gènesi que l'ha petat a 3CAT i que la petarà a Netflix",
         "es": "",
         "en": ""
       },
