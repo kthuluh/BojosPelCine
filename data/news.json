@@ -57,6 +57,31 @@
   ],
   "auto": [
     {
+      "id": "auto-podcast-podcast-3-temporada-7-que-hem-vist-abans-del-nadal-la-maria--2026-12-25",
+      "date": "2026-12-25",
+      "tag": {
+        "ca": "Podcast",
+        "es": "Podcast",
+        "en": "Podcast"
+      },
+      "title": {
+        "ca": "Podcàst 3 Temporada 7. Que hem vist abans del Nadal, la maria ens parla dels festivals.",
+        "es": "Podcàst 3 Temporada 7. Que hem vist abans del Nadal, la maria ens parla dels festivals.",
+        "en": "Podcàst 3 Temporada 7. Que hem vist abans del Nadal, la maria ens parla dels festivals."
+      },
+      "description": {
+        "ca": "En aquest programa us parlem de totes les novetats que hem vist aquest final d'any i que en pensem. En Cendrowsky ens comenta les sèries que creu que són imprescindibles i quina creu ell que és la millor de l'any. En Kthuluh ens parla d'alguna pel·li \"gamberra\" per aquest Nadal i una sèrie anime que està molt bé i la Maria ens explica que ha vist als festivals que ha estat últimament i que creu que és el millor que hi ha vist.",
+        "es": "",
+        "en": ""
+      },
+      "url": "https://www.ivoox.com/podcast-3-temporada-7-que-hem-vist-abans-audios-mp3_rf_185886180_1.html",
+      "url_label": {
+        "ca": "Escoltar",
+        "es": "Escuchar",
+        "en": "Listen"
+      }
+    },
+    {
       "id": "auto-video-E9wCggPAuUU",
       "date": "2026-11-27",
       "tag": {

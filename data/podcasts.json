@@ -3,6 +3,24 @@
   "source": "seed (substitueix scripts/sync_content.py amb el RSS de iVoox)",
   "episodes": [
     {
+      "id": "podcast-3-temporada-7-que-hem-vist-abans-del-nadal-la-maria--2026-12-25",
+      "title": {
+        "ca": "Podcàst 3 Temporada 7. Que hem vist abans del Nadal, la maria ens parla dels festivals.",
+        "es": "Podcàst 3 Temporada 7. Que hem vist abans del Nadal, la maria ens parla dels festivals.",
+        "en": "Podcàst 3 Temporada 7. Que hem vist abans del Nadal, la maria ens parla dels festivals."
+      },
+      "description": {
+        "ca": "En aquest programa us parlem de totes les novetats que hem vist aquest final d'any i que en pensem. En Cendrowsky ens comenta les sèries que creu que són imprescindibles i quina creu ell que és la millor de l'any. En Kthuluh ens parla d'alguna pel·li \"gamberra\" per aquest Nadal i una sèrie anime que està molt bé i la Maria ens explica que ha vist als festivals que ha estat últimament i que creu que és el millor que hi ha vist.",
+        "es": "",
+        "en": ""
+      },
+      "date": "2026-12-25",
+      "platform": "both",
+      "ivoox_url": "https://www.ivoox.com/podcast-3-temporada-7-que-hem-vist-abans-audios-mp3_rf_185886180_1.html",
+      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
+      "audio_url": "https://www.ivoox.com/podcast-3-temporada-7-que-hem-vist-abans_mf_185886180_feed_1.mp3?d=1798194595"
+    },
+    {
       "id": "podcast-2-temporada-7-especial-sitges-amb-el-jordi-bakero-de-2026-11-03",
       "title": {
         "ca": "Podcast 2 Temporada 7. Especial Sitges amb el Jordi Bakero de convidat.Torna la Maria amb la seva secció.",
@@ -523,24 +541,6 @@
       "ivoox_url": "https://www.ivoox.com/podcast-41-temp-4-les-pelis-dels-bojos-audios-mp3_rf_133277717_1.html",
       "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
       "audio_url": "https://www.ivoox.com/podcast-41-temp-4-les-pelis-dels-bojos_mf_133277717_feed_1.mp3"
-    },
-    {
-      "id": "podcast-40-temp-3-pulp-fiction-2024-06-18",
-      "title": {
-        "ca": "Podcast 40 Temp. 3 - Pulp Fiction",
-        "es": "Podcast 40 Temp. 3 - Pulp Fiction",
-        "en": "Podcast 40 Temp. 3 - Pulp Fiction"
-      },
-      "description": {
-        "ca": "Últim episodi de la tercera temporada. Repassem les últimes novetats vistes a cinema i plataformes. Parlem de Furiosa, Segundo premio, Concrete Utopia, Slow, la Patria Perdida entre d'altres. Una mica de cinetúlia sobre el cinema que està funcionant en sales petites, petites produccions. La Holy ens parla de    But I'm a Cheerleader. I el Melocotonassu del Cendrowsky: Pulp Fiction. Quina millor manera d'acabar la temporada així que Relaxeu-vos i deixeu-vos portar cap aquest meravellós món que és el 7è art. Una abraçada Família. Salut i metratge. Ens veiem a les sales.",
-        "es": "",
-        "en": ""
-      },
-      "date": "2024-06-18",
-      "platform": "both",
-      "ivoox_url": "https://www.ivoox.com/podcast-40-temp-3-pulp-fiction-audios-mp3_rf_130493304_1.html",
-      "spotify_url": "https://open.spotify.com/show/7KiGwDvF6c9iWWSPo8Qhdc",
-      "audio_url": "https://www.ivoox.com/podcast-40-temp-3-pulp-fiction_mf_130493304_feed_1.mp3"
     }
   ]
 }
