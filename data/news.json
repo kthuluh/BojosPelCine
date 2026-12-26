@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "_comment": "«manual»: edita aquest bloc per publicar una novetat (copia un element i canvia els camps). Pots afegir «expires»: «2027-02-01» perquè desaparegui sola quan passi la data. «auto»: el genera scripts/sync_content.py cada dia amb els episodis i vídeos dels últims 90 dies (fins a 4 de cada font; si en queden menys de 2, els 2 més recents). Els camps title/description accepten ca/es/en i cauen a ca.",
   "manual": [
     {
