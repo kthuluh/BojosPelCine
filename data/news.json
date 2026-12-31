@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "_comment": "«manual»: edita aquest bloc per publicar una novetat (copia un element i canvia els camps). Pots afegir «expires»: «2027-02-01» perquè desaparegui sola quan passi la data. «auto»: el genera scripts/sync_content.py cada dia amb els episodis i vídeos dels últims 90 dies (fins a 4 de cada font; si en queden menys de 2, els 2 més recents). Els camps title/description accepten ca/es/en i cauen a ca.",
   "manual": [
     {
@@ -204,31 +204,6 @@
         "ca": "Mira el vídeo",
         "es": "Ver el vídeo",
         "en": "Watch the video"
-      }
-    },
-    {
-      "id": "auto-podcast-podcast-1-temporada-7-estiu-2026-i-festival-de-sant-sebastia-2026-10-01",
-      "date": "2026-10-01",
-      "tag": {
-        "ca": "Podcast",
-        "es": "Podcast",
-        "en": "Podcast"
-      },
-      "title": {
-        "ca": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian",
-        "es": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian",
-        "en": "Podcast 1 Temporada 7. Estiu 2026 i festival de Sant Sebastian"
-      },
-      "description": {
-        "ca": "Tornem, després d'una temporadeta parats hi tornem. Volem ser-hi per explicar-vos el que anem veient un cop al mes. Així que mantindrem la regularitat i cada mes us portarem un nou \"podcast\" amb les nostres opinions i impressions sobre el que hem vist. També inclourem alguna entrevista sempre que ens sigui possible.\n\nAquest mes us parlem del que em visa aquest estiu i en Cendrowsky ens explica les seves aventures pel festival de San Sebastián, al final us deixem amb l'entrevista al David Pujol director de Gènesi, la nova sèries sobre El Bulli que teniu a 3Cat. Esperem que gaudiu tant com nosal",
-        "es": "",
-        "en": ""
-      },
-      "url": "https://www.ivoox.com/podcast-1-temporada-7-estiu-2026-i-festival-audios-mp3_rf_181521924_1.html",
-      "url_label": {
-        "ca": "Escoltar",
-        "es": "Escuchar",
-        "en": "Listen"
       }
     }
   ]
